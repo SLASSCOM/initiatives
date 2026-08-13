@@ -28,7 +28,7 @@ export const segmentIcons = {
   ),
 }
 
-export default function SegmentRow({ segment, initiatives, forums, index, onCardClick, selectedId }) {
+export default function SegmentRow({ segment, initiatives, forums, index, onCardClick, selectedId, selectedForumId }) {
   const hasInitiatives = segment.targetGroups.some(
     (tg) => tg.initiativeIds && tg.initiativeIds.length > 0
   )
@@ -68,6 +68,7 @@ export default function SegmentRow({ segment, initiatives, forums, index, onCard
               segmentIndex={index}
               onCardClick={onCardClick}
               selectedId={selectedId}
+              selectedForumId={selectedForumId}
             />
           ))}
         </div>

@@ -1,6 +1,6 @@
 import SegmentRow from './SegmentRow'
 
-export default function Matrix({ segments, initiatives, forums, onCardClick, selectedId }) {
+export default function Matrix({ segments, initiatives, forums, onCardClick, selectedId, selectedForumId }) {
   return (
     <div className="space-y-6">
       {segments.map((segment, index) => (
@@ -12,6 +12,7 @@ export default function Matrix({ segments, initiatives, forums, onCardClick, sel
           index={index}
           onCardClick={onCardClick}
           selectedId={selectedId}
+          selectedForumId={selectedForumId}
         />
       ))}
     </div>

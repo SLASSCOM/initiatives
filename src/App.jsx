@@ -3,10 +3,16 @@ import Header from './components/Header'
 import Matrix from './components/Matrix'
 import DetailModal from './components/DetailModal'
 
+function initiativeMatchesForum(initiative, forumId) {
+  if (!initiative) return false
+  return initiative.forumId === forumId || (initiative.supportingForumIds || []).includes(forumId)
+}
+
 export default function App() {
   const [data, setData] = useState(null)
   const [error, setError] = useState(null)
   const [selectedInitiative, setSelectedInitiative] = useState(null)
+  const [selectedForumId, setSelectedForumId] = useState(null)
 
   useEffect(() => {
     fetch('./data.json')
@@ -41,6 +47,13 @@ export default function App() {
     setSelectedInitiative(null)
   }
 
+  const handleSelectForum = (forumId) => {
+    setSelectedForumId(forumId)
+    if (selectedInitiative && forumId && !initiativeMatchesForum(selectedInitiative, forumId)) {
+      setSelectedInitiative(null)
+    }
+  }
+
   if (error) {
     return (
       <div className="min-h-screen flex items-center justify-center bg-bg-primary">
@@ -65,7 +78,11 @@ export default function App() {
 
   return (
     <div className="min-h-screen bg-bg-primary">
-      <Header forums={data.forums} />
+      <Header
+        forums={data.forums}
+        selectedForumId={selectedForumId}
+        onSelectForum={handleSelectForum}
+      />
       
       <main className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 pb-16 pt-8">
         <Matrix
@@ -74,6 +91,7 @@ export default function App() {
           forums={data.forums}
           onCardClick={handleCardClick}
           selectedId={selectedInitiative?.id}
+          selectedForumId={selectedForumId}
         />
       </main>
 

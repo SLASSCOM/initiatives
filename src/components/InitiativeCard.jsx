@@ -1,4 +1,4 @@
-export default function InitiativeCard({ id, initiative, forum, supportingForums = [], animationDelay, onClick, isSelected }) {
+export default function InitiativeCard({ id, initiative, forum, supportingForums = [], animationDelay, onClick, isSelected, isDimmed, isLead }) {
   const supportNames = supportingForums.map((f) => f.name).join(', ')
   const ariaLabel = [
     initiative.title,
@@ -6,18 +6,31 @@ export default function InitiativeCard({ id, initiative, forum, supportingForums
     supportNames ? `supported by ${supportNames}` : null,
   ].filter(Boolean).join(' — ')
 
+  const leadBorder = isLead && forum
+    ? { borderColor: forum.color, boxShadow: `0 0 0 1px ${forum.color}` }
+    : undefined
+
   return (
-    <div className="relative group">
+    <div
+      className={`relative group transition-[opacity,filter] duration-300 ${
+        isDimmed ? 'z-0 opacity-30 grayscale pointer-events-none' : 'z-10'
+      }`}
+    >
       <button
         id={`card-${id}`}
         type="button"
-        onClick={onClick}
-        className={`card-animate relative w-full h-full text-left rounded-xl border p-3.5 sm:p-4 cursor-pointer transition-all duration-200 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue ${
-          isSelected 
-            ? 'bg-brand-blue/5 border-brand-blue/40 shadow-inner' 
-            : 'bg-bg-card border-border-subtle/80 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-brand-blue/5 hover:border-brand-blue/20'
+        onClick={isDimmed ? undefined : onClick}
+        aria-disabled={isDimmed}
+        className={`card-animate relative w-full h-full text-left rounded-xl p-3.5 sm:p-4 transition-[transform,box-shadow,border-color,border-width,background-color] duration-200 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue ${
+          isDimmed
+            ? 'bg-bg-card border border-border-subtle/60 cursor-default'
+            : isLead
+              ? 'bg-bg-card border-2 cursor-pointer hover:-translate-y-0.5'
+              : isSelected
+                ? 'bg-brand-blue/5 border border-brand-blue/40 shadow-inner cursor-pointer'
+                : 'bg-bg-card border border-border-subtle/80 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-brand-blue/5 hover:border-brand-blue/20 cursor-pointer'
         }`}
-        style={{ animationDelay: `${animationDelay}s` }}
+        style={{ animationDelay: `${animationDelay}s`, ...leadBorder }}
         aria-label={ariaLabel}
         aria-pressed={isSelected}
       >

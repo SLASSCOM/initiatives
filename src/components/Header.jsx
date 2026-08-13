@@ -1,8 +1,11 @@
-export default function Header({ forums }) {
+export default function Header({ forums, selectedForumId, onSelectForum }) {
+  const chipBase =
+    'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold border transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white'
+
   return (
     <header className="sticky top-0 z-50 bg-brand-blue/95 backdrop-blur-md border-b border-white/10 shadow-lg shadow-brand-blue/20">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between h-16 sm:h-18">
+        <div className="flex flex-col gap-3 py-3 sm:flex-row sm:items-center sm:justify-between sm:min-h-16 sm:py-2.5">
           {/* Logo & Title */}
           <div className="flex items-center gap-3 min-w-0">
             <img
@@ -15,20 +18,43 @@ export default function Header({ forums }) {
             </h1>
           </div>
 
-          {/* Forum Legend */}
-          <div className="hidden md:flex items-center gap-1.5 flex-wrap justify-end">
-            {Object.entries(forums).map(([id, forum]) => (
-              <span
-                key={id}
-                className="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold text-white/90 bg-white/10 border border-white/10 transition-colors hover:bg-white/20"
-              >
-                <span
-                  className="w-2 h-2 rounded-full flex-shrink-0"
-                  style={{ backgroundColor: forum.color }}
-                />
-                {forum.name}
-              </span>
-            ))}
+          {/* Forum filters */}
+          <div className="flex items-center gap-1.5 flex-wrap sm:justify-end" role="group" aria-label="Filter by forum">
+            <button
+              type="button"
+              onClick={() => onSelectForum(null)}
+              aria-pressed={selectedForumId === null}
+              className={`${chipBase} ${
+                selectedForumId === null
+                  ? 'text-white bg-white/25 border-white/30'
+                  : 'text-white/80 bg-white/10 border-white/10 hover:bg-white/20'
+              }`}
+            >
+              All
+            </button>
+            {Object.entries(forums).map(([id, forum]) => {
+              const isSelected = selectedForumId === id
+              return (
+                <button
+                  type="button"
+                  key={id}
+                  onClick={() => onSelectForum(isSelected ? null : id)}
+                  aria-pressed={isSelected}
+                  className={`${chipBase} ${
+                    isSelected
+                      ? 'text-white border-white/20'
+                      : 'text-white/90 bg-white/10 border-white/10 hover:bg-white/20'
+                  }`}
+                  style={isSelected ? { backgroundColor: forum.color } : undefined}
+                >
+                  <span
+                    className="w-2 h-2 rounded-full flex-shrink-0"
+                    style={{ backgroundColor: isSelected ? 'rgba(255,255,255,0.7)' : forum.color }}
+                  />
+                  {forum.shortName || forum.name}
+                </button>
+              )
+            })}
           </div>
         </div>
       </div>

@@ -1,6 +1,6 @@
 import InitiativeCard from './InitiativeCard'
 
-export default function TargetGroupColumn({ targetGroup, initiatives, forums, segmentIndex, onCardClick, selectedId }) {
+export default function TargetGroupColumn({ targetGroup, initiatives, forums, segmentIndex, onCardClick, selectedId, selectedForumId }) {
   const hasCards = targetGroup.initiativeIds && targetGroup.initiativeIds.length > 0
 
   return (
@@ -28,6 +28,9 @@ export default function TargetGroupColumn({ targetGroup, initiatives, forums, se
               .map((forumId) => forums[forumId] ? { id: forumId, ...forums[forumId] } : null)
               .filter(Boolean)
 
+            const isLead = Boolean(selectedForumId) && initiative.forumId === selectedForumId
+            const isDimmed = Boolean(selectedForumId) && !isLead && !(initiative.supportingForumIds || []).includes(selectedForumId)
+
             return (
               <InitiativeCard
                 key={id}
@@ -38,6 +41,8 @@ export default function TargetGroupColumn({ targetGroup, initiatives, forums, se
                 animationDelay={segmentIndex * 0.05 + cardIndex * 0.06}
                 onClick={() => onCardClick(id)}
                 isSelected={selectedId === id}
+                isDimmed={isDimmed}
+                isLead={isLead}
               />
             )
           })}

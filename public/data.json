@@ -6,27 +6,33 @@
     "forums": {
         "capacity": {
             "name": "Capacity Forum",
+            "shortName": "Capacity",
             "color": "#0096D6"
         },
         "hr": {
             "name": "HR Forum",
+            "shortName": "HR",
             "color": "#F26522"
-        },
-        "academy": {
-            "name": "SLASSCOM Academy",
-            "color": "#8CC63F"
         },
         "engineering": {
             "name": "Engineering Forum",
+            "shortName": "Engineering",
             "color": "#662D91"
-        },
-        "membership": {
-            "name": "Membership",
-            "color": "#E31837"
         },
         "wtech": {
             "name": "WTech Forum",
+            "shortName": "WTech",
             "color": "#E83E8C"
+        },
+        "academy": {
+            "name": "SLASSCOM Academy",
+            "shortName": "Academy",
+            "color": "#8CC63F"
+        },
+        "membership": {
+            "name": "Membership",
+            "shortName": "Membership",
+            "color": "#E31837"
         }
     },
     "initiatives": {
@@ -140,7 +146,7 @@
             "isNew": true
         },
         "hr_summit": {
-            "title": "HR Summit",
+            "title": "People Summit",
             "description": "Annual gathering of HR professionals focusing on talent retention and growth.",
             "forumId": "hr",
             "isNew": false
