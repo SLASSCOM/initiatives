@@ -3,7 +3,7 @@ export default function Header({ forums, selectedForumId, onSelectForum }) {
     'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold border transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white'
 
   return (
-    <header className="sticky top-0 z-50 bg-brand-blue/95 backdrop-blur-md border-b border-white/10 shadow-lg shadow-brand-blue/20">
+    <header className="sticky top-0 z-50 bg-brand-blue border-b border-white/10 [transform:translateZ(0)]">
       <div className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex flex-col gap-3 py-3 sm:flex-row sm:items-center sm:justify-between sm:min-h-16 sm:py-2.5">
           {/* Logo & Title */}

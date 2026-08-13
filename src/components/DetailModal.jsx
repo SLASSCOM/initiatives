@@ -18,8 +18,10 @@ export default function DetailModal({ initiative, onClose }) {
 
     // We use a timeout to avoid conflicts with React state updates when clicking cards rapidly
     if (initiative) {
-      setTimeout(() => dialog.showModal(), 0)
-    } else {
+      if (typeof dialog.showModal === 'function' && !dialog.open) {
+        setTimeout(() => dialog.showModal(), 0)
+      }
+    } else if (typeof dialog.close === 'function' && dialog.open) {
       dialog.close()
     }
   }, [initiative])

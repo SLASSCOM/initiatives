@@ -23,6 +23,7 @@ body {
   background-color: var(--color-bg-primary);
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
 }
 
 /* ─── Staggered card entrance animation ─── */
@@ -56,7 +57,11 @@ body {
 }
 
 /* ─── Detail Modal (native <dialog>) ─── */
-dialog.detail-modal {
+dialog.detail-modal:not([open]) {
+  display: none !important;
+}
+
+dialog.detail-modal[open] {
   margin: 0 0 0 auto;
   border: none;
   border-radius: 16px 0 0 16px;
@@ -68,19 +73,11 @@ dialog.detail-modal {
   background: var(--color-bg-card);
   box-shadow: -10px 0 40px rgba(0, 0, 0, 0.1);
   overflow-y: auto;
-
-  /* Transition setup for entry/exit (slide from right) */
-  opacity: 0;
-  transform: translateX(100%);
-  transition-property: opacity, transform, display, overlay;
-  transition-duration: 0.3s;
-  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
-  transition-behavior: allow-discrete;
-}
-
-dialog.detail-modal[open] {
   opacity: 1;
   transform: translateX(0);
+  transition-property: opacity, transform;
+  transition-duration: 0.3s;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
 
   @starting-style {
     opacity: 0;
@@ -88,23 +85,12 @@ dialog.detail-modal[open] {
   }
 }
 
-dialog.detail-modal::backdrop {
-  background-color: rgba(0, 0, 0, 0);
-  backdrop-filter: blur(0px);
-  transition:
-    background-color 0.3s ease-out,
-    backdrop-filter 0.3s ease-out,
-    display 0.3s allow-discrete,
-    overlay 0.3s allow-discrete;
-}
-
 dialog.detail-modal[open]::backdrop {
   background-color: rgba(12, 35, 64, 0.5);
-  backdrop-filter: blur(4px);
+  transition: background-color 0.3s ease-out;
 
   @starting-style {
     background-color: rgba(0, 0, 0, 0);
-    backdrop-filter: blur(0px);
   }
 }
 
@@ -118,13 +104,9 @@ dialog.detail-modal[open]::backdrop {
     animation: none;
   }
 
-  dialog.detail-modal {
-    transform: none;
-    transition-duration: 0.1s;
-  }
-
   dialog.detail-modal[open] {
     transform: none;
+    transition-duration: 0.1s;
 
     @starting-style {
       transform: none;
