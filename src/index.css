@@ -67,7 +67,7 @@ dialog.detail-modal {
   max-height: 100dvh;
   background: var(--color-bg-card);
   box-shadow: -10px 0 40px rgba(0, 0, 0, 0.1);
-  overflow: hidden;
+  overflow-y: auto;
 
   /* Transition setup for entry/exit (slide from right) */
   opacity: 0;

@@ -40,24 +40,28 @@
             "title": "Compensation & Benefits Survey",
             "description": "Annual industry benchmark report on HR practices and remuneration.",
             "forumId": "hr",
+            "supportingForumIds": ["capacity"],
             "isNew": false
         },
         "nexttech_leadership": {
             "title": "NextTech Leadership Development",
             "description": "Leadership program tailored for experienced tech professionals.",
             "forumId": "academy",
+            "supportingForumIds": ["capacity"],
             "isNew": false
         },
         "professional_skills": {
             "title": "Professional Skills Program",
             "description": "Skill enhancement covering soft skills and professional etiquette.",
             "forumId": "academy",
+            "supportingForumIds": ["capacity"],
             "isNew": false
         },
         "academia_immersive": {
             "title": "Academia Immersive Program",
             "description": "Program to give university academics direct exposure to current industry practices.",
             "forumId": "capacity",
+            "supportingForumIds": ["hr"],
             "isNew": false
         },
         "bridging_skill_gap": {
@@ -76,6 +80,7 @@
             "title": "Industry Personas",
             "description": "Career path mapping for early career professionals and undergraduates.",
             "forumId": "capacity",
+            "supportingForumIds": ["hr", "engineering"],
             "isNew": true
         },
         "techkids_clubs": {
@@ -111,7 +116,8 @@
         "virtual_internship": {
             "title": "Virtual Internship Platform",
             "description": "Remote internship opportunities for 3rd and 4th-year undergraduates.",
-            "forumId": "capacity",
+            "forumId": "academy",
+            "supportingForumIds": ["capacity"],
             "isNew": true
         },
         "future_careers_bridge": {
@@ -130,6 +136,7 @@
             "title": "Adaptable (AI-Driven/ Forward-Deployed/ Product-minded) Engineer",
             "description": "Continuous learning program for modern engineering practices.",
             "forumId": "engineering",
+            "supportingForumIds": ["capacity"],
             "isNew": true
         },
         "hr_summit": {
@@ -172,6 +179,7 @@
             "title": "Employability Skills Survey",
             "description": "Survey assessing the employability skills of computing graduates to identify gaps between academic preparation and industry expectations.",
             "forumId": "capacity",
+            "supportingForumIds": ["hr"],
             "isNew": false
         },
         "grad_output_survey": {
@@ -196,8 +204,6 @@
                 {
                     "title": "Experienced Professionals",
                     "initiativeIds": [
-                        "comp_ben_survey",
-                        "nexttech_leadership",
                         "adaptable_engineer",
                         "hr_summit",
                         "quality_summit",
@@ -208,10 +214,10 @@
                 {
                     "title": "Early Career Professionals",
                     "initiativeIds": [
-                        "professional_skills",
-                        "industry_personas",
+                        "nexttech_leadership",
                         "adaptable_engineer",
-                        "employability_skills_survey"
+                        "professional_skills",
+                        "industry_personas"
                     ]
                 }
             ]
@@ -247,21 +253,21 @@
                 {
                     "title": "Undergraduates (3rd - 4th yrs)",
                     "initiativeIds": [
+                        "industry_personas",
                         "professional_skills",
                         "bridging_skill_gap",
                         "exploration_day",
-                        "virtual_internship",
-                        "industry_personas"
+                        "virtual_internship"
                     ]
                 },
                 {
                     "title": "Undergraduates (1st - 2nd) / Vocational (Dip, HND)",
                     "initiativeIds": [
+                        "industry_personas",
                         "professional_skills",
                         "future_careers_bridge",
                         "industry_awareness",
-                        "exploration_day",
-                        "industry_personas"
+                        "exploration_day"
                     ]
                 }
             ]

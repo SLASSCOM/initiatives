@@ -21,7 +21,20 @@ export default function App() {
   const handleCardClick = (initiativeId) => {
     const initiative = data.initiatives[initiativeId]
     const forum = data.forums[initiative.forumId]
-    setSelectedInitiative({ ...initiative, id: initiativeId, forum })
+    const supportingForums = (initiative.supportingForumIds || [])
+      .map((forumId) => data.forums[forumId] ? { id: forumId, ...data.forums[forumId] } : null)
+      .filter(Boolean)
+    const placements = data.segments
+      .map((segment) => {
+        const groups = segment.targetGroups
+          .filter((tg) => tg.initiativeIds?.includes(initiativeId))
+          .map((tg) => tg.title)
+        if (groups.length === 0) return null
+        return { id: segment.id, title: segment.title, groups }
+      })
+      .filter(Boolean)
+
+    setSelectedInitiative({ ...initiative, id: initiativeId, forum, supportingForums, placements })
   }
 
   const handleCloseModal = () => {

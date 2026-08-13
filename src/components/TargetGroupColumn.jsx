@@ -24,6 +24,9 @@ export default function TargetGroupColumn({ targetGroup, initiatives, forums, se
             const initiative = initiatives[id]
             if (!initiative) return null
             const forum = forums[initiative.forumId]
+            const supportingForums = (initiative.supportingForumIds || [])
+              .map((forumId) => forums[forumId] ? { id: forumId, ...forums[forumId] } : null)
+              .filter(Boolean)
 
             return (
               <InitiativeCard
@@ -31,6 +34,7 @@ export default function TargetGroupColumn({ targetGroup, initiatives, forums, se
                 id={id}
                 initiative={initiative}
                 forum={forum}
+                supportingForums={supportingForums}
                 animationDelay={segmentIndex * 0.05 + cardIndex * 0.06}
                 onClick={() => onCardClick(id)}
                 isSelected={selectedId === id}

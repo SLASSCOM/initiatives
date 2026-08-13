@@ -1,4 +1,11 @@
-export default function InitiativeCard({ id, initiative, forum, animationDelay, onClick, isSelected }) {
+export default function InitiativeCard({ id, initiative, forum, supportingForums = [], animationDelay, onClick, isSelected }) {
+  const supportNames = supportingForums.map((f) => f.name).join(', ')
+  const ariaLabel = [
+    initiative.title,
+    forum ? `led by ${forum.name}` : null,
+    supportNames ? `supported by ${supportNames}` : null,
+  ].filter(Boolean).join(' — ')
+
   return (
     <div className="relative group">
       <button
@@ -11,7 +18,7 @@ export default function InitiativeCard({ id, initiative, forum, animationDelay, 
             : 'bg-bg-card border-border-subtle/80 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-brand-blue/5 hover:border-brand-blue/20'
         }`}
         style={{ animationDelay: `${animationDelay}s` }}
-        aria-label={`${initiative.title} — ${forum?.name || 'Unknown forum'}`}
+        aria-label={ariaLabel}
         aria-pressed={isSelected}
       >
         {/* New Badge */}
@@ -28,15 +35,29 @@ export default function InitiativeCard({ id, initiative, forum, animationDelay, 
           {initiative.title}
         </p>
 
-        {/* Forum Chip */}
-        {forum && (
-          <span
-            className="inline-flex items-center gap-1 mt-2.5 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-semibold text-white"
-            style={{ backgroundColor: forum.color }}
-          >
-            <span className="w-1.5 h-1.5 rounded-full bg-white/40 flex-shrink-0" />
-            {forum.name}
-          </span>
+        {/* Forum chips: lead in color, supporting in grey */}
+        {(forum || supportingForums.length > 0) && (
+          <div className="flex flex-wrap items-center gap-1 mt-2.5">
+            {forum && (
+              <span
+                className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-semibold text-white"
+                style={{ backgroundColor: forum.color }}
+              >
+                <span className="w-1.5 h-1.5 rounded-full bg-white/40 flex-shrink-0" />
+                {forum.name}
+              </span>
+            )}
+            {supportingForums.map((supportForum) => (
+              <span
+                key={supportForum.id}
+                className="inline-flex items-center gap-1 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-medium text-text-secondary bg-bg-primary border border-border-subtle"
+                title={`Supported by ${supportForum.name}`}
+              >
+                <span className="w-1.5 h-1.5 rounded-full bg-text-secondary/30 flex-shrink-0" />
+                {supportForum.name}
+              </span>
+            ))}
+          </div>
         )}
       </button>
     </div>

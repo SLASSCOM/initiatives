@@ -1,4 +1,13 @@
 import { useRef, useEffect } from 'react'
+import { segmentIcons } from './SegmentRow'
+
+function placementSummary(placements) {
+  const groupCount = placements.reduce((n, p) => n + p.groups.length, 0)
+  const segmentCount = placements.length
+  const groupLabel = groupCount === 1 ? 'group' : 'groups'
+  const segmentLabel = segmentCount === 1 ? 'segment' : 'segments'
+  return `${groupCount} ${groupLabel} · ${segmentCount} ${segmentLabel}`
+}
 
 export default function DetailModal({ initiative, onClose }) {
   const dialogRef = useRef(null)
@@ -77,16 +86,42 @@ export default function DetailModal({ initiative, onClose }) {
               {initiative.title}
             </h2>
 
-            {/* Forum chip */}
-            {initiative.forum && (
-              <span
-                className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold text-white mb-5"
-                style={{ backgroundColor: initiative.forum.color }}
-              >
-                <span className="w-2 h-2 rounded-full bg-white/30" />
-                {initiative.forum.name}
-              </span>
-            )}
+            {/* Forums: lead + supporting */}
+            <div className="flex flex-col gap-2.5 mb-5">
+              {initiative.forum && (
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-text-secondary w-[5.5rem] shrink-0">
+                    Led by
+                  </span>
+                  <span
+                    className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold text-white"
+                    style={{ backgroundColor: initiative.forum.color }}
+                  >
+                    <span className="w-2 h-2 rounded-full bg-white/30" />
+                    {initiative.forum.name}
+                  </span>
+                </div>
+              )}
+              {initiative.supportingForums?.length > 0 && (
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="text-[10px] font-bold uppercase tracking-wider text-text-secondary w-[5.5rem] shrink-0">
+                    Supported by
+                  </span>
+                  <div className="flex flex-wrap gap-1.5">
+                    {initiative.supportingForums.map((supportForum) => (
+                      <span
+                        key={supportForum.id}
+                        className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold text-white"
+                        style={{ backgroundColor: supportForum.color }}
+                      >
+                        <span className="w-2 h-2 rounded-full bg-white/30" />
+                        {supportForum.name}
+                      </span>
+                    ))}
+                  </div>
+                </div>
+              )}
+            </div>
 
             {/* Description */}
             <div className="border-t border-border-subtle/60 pt-5 mt-1">
@@ -94,6 +129,50 @@ export default function DetailModal({ initiative, onClose }) {
                 {initiative.description}
               </p>
             </div>
+
+            {/* Segment & group placements */}
+            {initiative.placements?.length > 0 && (
+              <div className="border-t border-border-subtle/60 pt-5 mt-5">
+                <div className="flex items-baseline justify-between gap-3 mb-3">
+                  <h3 className="text-[11px] font-bold uppercase tracking-wider text-text-secondary">
+                    Contributes to
+                  </h3>
+                  <span className="text-[11px] text-text-secondary/70">
+                    {placementSummary(initiative.placements)}
+                  </span>
+                </div>
+
+                <div className="space-y-2.5">
+                  {initiative.placements.map((placement) => (
+                    <div
+                      key={placement.id}
+                      className="rounded-xl border border-border-subtle/70 bg-bg-primary/80 p-3.5"
+                    >
+                      <div className="flex items-center gap-2 mb-2">
+                        {segmentIcons[placement.id] && (
+                          <span className="text-brand-blue/70 [&>svg]:w-4 [&>svg]:h-4">
+                            {segmentIcons[placement.id]}
+                          </span>
+                        )}
+                        <p className="font-heading text-text-primary font-semibold text-sm">
+                          {placement.title}
+                        </p>
+                      </div>
+                      <div className="flex flex-wrap gap-1.5">
+                        {placement.groups.map((group) => (
+                          <span
+                            key={group}
+                            className="inline-flex items-center px-2.5 py-1 rounded-full bg-bg-card border border-border-subtle text-[11px] font-medium text-text-secondary"
+                          >
+                            {group}
+                          </span>
+                        ))}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            )}
           </div>
         </div>
       )}
