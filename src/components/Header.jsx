@@ -5,19 +5,14 @@ export default function Header({ forums }) {
         <div className="flex items-center justify-between h-16 sm:h-18">
           {/* Logo & Title */}
           <div className="flex items-center gap-3 min-w-0">
-            <div className="flex-shrink-0 w-9 h-9 rounded-lg bg-white/15 flex items-center justify-center">
-              <svg xmlns="http://www.w3.org/2000/svg" className="w-5 h-5 text-white" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
-                <path strokeLinecap="round" strokeLinejoin="round" d="M19.5 14.25v-2.625a3.375 3.375 0 00-3.375-3.375h-1.5A1.125 1.125 0 0113.5 7.125v-1.5a3.375 3.375 0 00-3.375-3.375H8.25m0 12.75h7.5m-7.5 3H12M10.5 2.25H5.625c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125V11.25a9 9 0 00-9-9z" />
-              </svg>
-            </div>
-            <div className="min-w-0">
-              <h1 className="font-heading text-white font-bold text-base sm:text-lg leading-tight truncate">
-                Talent Pillar
-              </h1>
-              <p className="text-white/50 text-[11px] sm:text-xs font-medium tracking-wide uppercase hidden sm:block">
-                SLASSCOM Initiative Matrix
-              </p>
-            </div>
+            <img
+              src="./slasscom-logo-WHITE--1536x294.webp"
+              alt="SLASSCOM"
+              className="h-7 sm:h-8 w-auto flex-shrink-0"
+            />
+            <h1 className="font-heading text-white font-bold text-base sm:text-lg leading-tight truncate border-l border-white/20 pl-3">
+              SLASSCOM Initiatives
+            </h1>
           </div>
 
           {/* Forum Legend */}
