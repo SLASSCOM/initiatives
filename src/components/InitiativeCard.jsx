@@ -1,0 +1,44 @@
+export default function InitiativeCard({ id, initiative, forum, animationDelay, onClick, isSelected }) {
+  return (
+    <div className="relative group">
+      <button
+        id={`card-${id}`}
+        type="button"
+        onClick={onClick}
+        className={`card-animate relative w-full h-full text-left rounded-xl border p-3.5 sm:p-4 cursor-pointer transition-all duration-200 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue ${
+          isSelected 
+            ? 'bg-brand-blue/5 border-brand-blue/40 shadow-inner' 
+            : 'bg-bg-card border-border-subtle/80 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-brand-blue/5 hover:border-brand-blue/20'
+        }`}
+        style={{ animationDelay: `${animationDelay}s` }}
+        aria-label={`${initiative.title} — ${forum?.name || 'Unknown forum'}`}
+        aria-pressed={isSelected}
+      >
+        {/* New Badge */}
+        {initiative.isNew && (
+          <span className="badge-pulse absolute -top-1.5 -right-1.5 inline-flex items-center px-2 py-0.5 rounded-full text-[10px] font-bold uppercase tracking-wider bg-badge-new text-white shadow-sm">
+            New
+          </span>
+        )}
+
+        {/* Title */}
+        <p className={`font-semibold text-[13px] sm:text-sm leading-snug pr-6 transition-colors duration-200 ${
+          isSelected ? 'text-brand-blue' : 'text-text-primary group-hover:text-brand-blue'
+        }`}>
+          {initiative.title}
+        </p>
+
+        {/* Forum Chip */}
+        {forum && (
+          <span
+            className="inline-flex items-center gap-1 mt-2.5 px-2 py-0.5 rounded-full text-[10px] sm:text-[11px] font-semibold text-white"
+            style={{ backgroundColor: forum.color }}
+          >
+            <span className="w-1.5 h-1.5 rounded-full bg-white/40 flex-shrink-0" />
+            {forum.name}
+          </span>
+        )}
+      </button>
+    </div>
+  )
+}

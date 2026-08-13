@@ -1,0 +1,48 @@
+import InitiativeCard from './InitiativeCard'
+
+export default function TargetGroupColumn({ targetGroup, initiatives, forums, segmentIndex, onCardClick, selectedId }) {
+  const hasCards = targetGroup.initiativeIds && targetGroup.initiativeIds.length > 0
+
+  return (
+    <div className="bg-bg-card p-4 sm:p-5">
+      {/* Target Group Sub-header */}
+      <div className="flex items-center gap-2 mb-3 pb-2.5 border-b border-border-subtle/60">
+        <h3 className="font-heading text-text-primary font-semibold text-sm tracking-tight">
+          {targetGroup.title}
+        </h3>
+        {hasCards && (
+          <span className="ml-auto text-[10px] font-semibold text-text-secondary/50 bg-bg-primary rounded-full px-2 py-0.5">
+            {targetGroup.initiativeIds.length}
+          </span>
+        )}
+      </div>
+
+      {/* Cards Stack */}
+      {hasCards ? (
+        <div className="grid grid-cols-[repeat(auto-fill,minmax(12rem,1fr))] gap-2.5">
+          {targetGroup.initiativeIds.map((id, cardIndex) => {
+            const initiative = initiatives[id]
+            if (!initiative) return null
+            const forum = forums[initiative.forumId]
+
+            return (
+              <InitiativeCard
+                key={id}
+                id={id}
+                initiative={initiative}
+                forum={forum}
+                animationDelay={segmentIndex * 0.05 + cardIndex * 0.06}
+                onClick={() => onCardClick(id)}
+                isSelected={selectedId === id}
+              />
+            )
+          })}
+        </div>
+      ) : (
+        <div className="py-6 text-center">
+          <p className="text-text-secondary/40 text-xs italic">No initiatives yet</p>
+        </div>
+      )}
+    </div>
+  )
+}

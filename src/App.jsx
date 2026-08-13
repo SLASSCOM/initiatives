@@ -1,0 +1,74 @@
+import { useState, useEffect } from 'react'
+import Header from './components/Header'
+import Matrix from './components/Matrix'
+import DetailModal from './components/DetailModal'
+
+export default function App() {
+  const [data, setData] = useState(null)
+  const [error, setError] = useState(null)
+  const [selectedInitiative, setSelectedInitiative] = useState(null)
+
+  useEffect(() => {
+    fetch('./data.json')
+      .then((res) => {
+        if (!res.ok) throw new Error('Failed to load data')
+        return res.json()
+      })
+      .then(setData)
+      .catch((err) => setError(err.message))
+  }, [])
+
+  const handleCardClick = (initiativeId) => {
+    const initiative = data.initiatives[initiativeId]
+    const forum = data.forums[initiative.forumId]
+    setSelectedInitiative({ ...initiative, id: initiativeId, forum })
+  }
+
+  const handleCloseModal = () => {
+    setSelectedInitiative(null)
+  }
+
+  if (error) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-bg-primary">
+        <div className="text-center p-8">
+          <p className="text-text-secondary text-lg">Unable to load data</p>
+          <p className="text-text-secondary/60 text-sm mt-2">{error}</p>
+        </div>
+      </div>
+    )
+  }
+
+  if (!data) {
+    return (
+      <div className="min-h-screen flex items-center justify-center bg-bg-primary">
+        <div className="flex flex-col items-center gap-3">
+          <div className="w-8 h-8 border-3 border-brand-blue/20 border-t-brand-blue rounded-full animate-spin" />
+          <p className="text-text-secondary text-sm font-medium">Loading initiatives…</p>
+        </div>
+      </div>
+    )
+  }
+
+  return (
+    <div className="min-h-screen bg-bg-primary">
+      <Header forums={data.forums} />
+      
+      <main className="max-w-[1400px] mx-auto px-4 sm:px-6 lg:px-8 pb-16 pt-8">
+        <Matrix
+          segments={data.segments}
+          initiatives={data.initiatives}
+          forums={data.forums}
+          onCardClick={handleCardClick}
+          selectedId={selectedInitiative?.id}
+        />
+      </main>
+
+      {/* Slide-over Modal */}
+      <DetailModal
+        initiative={selectedInitiative}
+        onClose={handleCloseModal}
+      />
+    </div>
+  )
+}

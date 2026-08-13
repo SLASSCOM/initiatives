@@ -1,0 +1,307 @@
+{
+    "metadata": {
+        "lastUpdated": "2026-08-13",
+        "version": "1.0.0"
+    },
+    "forums": {
+        "capacity": {
+            "name": "Capacity Forum",
+            "color": "#0096D6"
+        },
+        "hr": {
+            "name": "HR Forum",
+            "color": "#F26522"
+        },
+        "academy": {
+            "name": "SLASSCOM Academy",
+            "color": "#8CC63F"
+        },
+        "engineering": {
+            "name": "Engineering Forum",
+            "color": "#662D91"
+        },
+        "membership": {
+            "name": "Membership",
+            "color": "#E31837"
+        },
+        "wtech": {
+            "name": "WTech Forum",
+            "color": "#E83E8C"
+        }
+    },
+    "initiatives": {
+        "cxo_breakfasts": {
+            "title": "CXO Breakfasts",
+            "description": "Exclusive networking and knowledge-sharing sessions for C-level executives in the IT/BPM sector.",
+            "forumId": "membership",
+            "isNew": false
+        },
+        "comp_ben_survey": {
+            "title": "Compensation & Benefits Survey",
+            "description": "Annual industry benchmark report on HR practices and remuneration.",
+            "forumId": "hr",
+            "isNew": false
+        },
+        "nexttech_leadership": {
+            "title": "NextTech Leadership Development",
+            "description": "Leadership program tailored for experienced tech professionals.",
+            "forumId": "academy",
+            "isNew": false
+        },
+        "professional_skills": {
+            "title": "Professional Skills Program",
+            "description": "Skill enhancement covering soft skills and professional etiquette.",
+            "forumId": "academy",
+            "isNew": false
+        },
+        "academia_immersive": {
+            "title": "Academia Immersive Program",
+            "description": "Program to give university academics direct exposure to current industry practices.",
+            "forumId": "capacity",
+            "isNew": false
+        },
+        "bridging_skill_gap": {
+            "title": "Bridging the Skill Gap",
+            "description": "Targeted interventions to align senior undergraduate skills with industry demands.",
+            "forumId": "capacity",
+            "isNew": false
+        },
+        "exploration_day": {
+            "title": "Exploration Day",
+            "description": "Open days for academics, students, and schools to explore tech industry environments.",
+            "forumId": "capacity",
+            "isNew": false
+        },
+        "industry_personas": {
+            "title": "Industry Personas",
+            "description": "Career path mapping for early career professionals and undergraduates.",
+            "forumId": "capacity",
+            "isNew": true
+        },
+        "techkids_clubs": {
+            "title": "TechKids Code Clubs",
+            "description": "Grassroots coding clubs targeting children from grades 1-9.",
+            "forumId": "capacity",
+            "isNew": false
+        },
+        "techkids_hackathons": {
+            "title": "TechKids Hackathons",
+            "description": "Competitive coding and problem-solving events for school children.",
+            "forumId": "capacity",
+            "isNew": false
+        },
+        "accredited_trainer": {
+            "title": "SLASSCOM Accredited Trainer",
+            "description": "Train-the-trainer program empowering school teachers with modern IT education tools.",
+            "forumId": "capacity",
+            "isNew": false
+        },
+        "wg_curriculum": {
+            "title": "Industry-Academia WG: Curriculum Revisions",
+            "description": "Working group focused on modernizing university IT curricula.",
+            "forumId": "capacity",
+            "isNew": true
+        },
+        "wg_industry_exp": {
+            "title": "Industry-Academia WG: Industry Experiences",
+            "description": "Working group facilitating industrial placements and research for academics.",
+            "forumId": "capacity",
+            "isNew": true
+        },
+        "virtual_internship": {
+            "title": "Virtual Internship Platform",
+            "description": "Remote internship opportunities for 3rd and 4th-year undergraduates.",
+            "forumId": "capacity",
+            "isNew": true
+        },
+        "future_careers_bridge": {
+            "title": "Future Careers BRIDGE",
+            "description": "Foundational tech competency program for early undergraduates and vocational students.",
+            "forumId": "capacity",
+            "isNew": false
+        },
+        "industry_awareness": {
+            "title": "Industry Awareness Sessions",
+            "description": "Seminars introducing early graduates to the realities of the IT/BPM sector.",
+            "forumId": "capacity",
+            "isNew": false
+        },
+        "adaptable_engineer": {
+            "title": "Adaptable (AI-Driven/ Forward-Deployed/ Product-minded) Engineer",
+            "description": "Continuous learning program for modern engineering practices.",
+            "forumId": "engineering",
+            "isNew": true
+        },
+        "hr_summit": {
+            "title": "HR Summit",
+            "description": "Annual gathering of HR professionals focusing on talent retention and growth.",
+            "forumId": "hr",
+            "isNew": false
+        },
+        "quality_summit": {
+            "title": "Quality Summit",
+            "description": "Conference driven by the Quality Forum focusing on QA and engineering standards.",
+            "forumId": "engineering",
+            "isNew": false
+        },
+        "ai_summit": {
+            "title": "AI Summit",
+            "description": "Premier event focusing on Artificial Intelligence adoption and innovation.",
+            "forumId": "engineering",
+            "isNew": false
+        },
+        "wtech_mentoring": {
+            "title": "WTech Mentoring Program",
+            "description": "Mentorship pairing for aspiring female tech entrepreneurs.",
+            "forumId": "wtech",
+            "isNew": false
+        },
+        "academy_corporate": {
+            "title": "SLASSCOM Academy Programs",
+            "description": "Corporate training and upskilling programs offered by SLASSCOM Academy for professionals across industries.",
+            "forumId": "academy",
+            "isNew": false
+        },
+        "national_initiatives": {
+            "title": "Support National Digital Initiatives (ICTA / GovTech)",
+            "description": "SLASSCOM supports national digital transformation initiatives led by ICTA and GovTech Sri Lanka, contributing to digital literacy and public sector modernization.",
+            "forumId": "capacity",
+            "isNew": false
+        },
+        "employability_skills_survey": {
+            "title": "Employability Skills Survey",
+            "description": "Survey assessing the employability skills of computing graduates to identify gaps between academic preparation and industry expectations.",
+            "forumId": "capacity",
+            "isNew": false
+        },
+        "grad_output_survey": {
+            "title": "Computing Graduate Output Survey",
+            "description": "Annual survey tracking the output and employment outcomes of computing graduates from Sri Lankan universities.",
+            "forumId": "capacity",
+            "isNew": false
+        }
+    },
+    "segments": [
+        {
+            "id": "seg_it_bpm",
+            "title": "Knowledge & Innovation Industry (IT/BPM)",
+            "targetGroups": [
+                {
+                    "title": "CXOs",
+                    "initiativeIds": [
+                        "cxo_breakfasts",
+                        "comp_ben_survey"
+                    ]
+                },
+                {
+                    "title": "Experienced Professionals",
+                    "initiativeIds": [
+                        "comp_ben_survey",
+                        "nexttech_leadership",
+                        "adaptable_engineer",
+                        "hr_summit",
+                        "quality_summit",
+                        "ai_summit",
+                        "wtech_mentoring"
+                    ]
+                },
+                {
+                    "title": "Early Career Professionals",
+                    "initiativeIds": [
+                        "professional_skills",
+                        "industry_personas",
+                        "adaptable_engineer",
+                        "employability_skills_survey"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "seg_other_industry",
+            "title": "Other Industry",
+            "targetGroups": [
+                {
+                    "title": "Corporate Professionals & Organizations",
+                    "initiativeIds": [
+                        "academy_corporate"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "seg_university",
+            "title": "University",
+            "targetGroups": [
+                {
+                    "title": "Academics",
+                    "initiativeIds": [
+                        "academia_immersive",
+                        "exploration_day",
+                        "wg_curriculum",
+                        "wg_industry_exp",
+                        "employability_skills_survey",
+                        "grad_output_survey",
+                        "industry_personas"
+                    ]
+                },
+                {
+                    "title": "Undergraduates (3rd - 4th yrs)",
+                    "initiativeIds": [
+                        "professional_skills",
+                        "bridging_skill_gap",
+                        "exploration_day",
+                        "virtual_internship",
+                        "industry_personas"
+                    ]
+                },
+                {
+                    "title": "Undergraduates (1st - 2nd) / Vocational (Dip, HND)",
+                    "initiativeIds": [
+                        "professional_skills",
+                        "future_careers_bridge",
+                        "industry_awareness",
+                        "exploration_day",
+                        "industry_personas"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "seg_citizen",
+            "title": "Citizen",
+            "targetGroups": [
+                {
+                    "title": "General Public & Local Communities",
+                    "initiativeIds": [
+                        "national_initiatives"
+                    ]
+                }
+            ]
+        },
+        {
+            "id": "seg_school",
+            "title": "School",
+            "targetGroups": [
+                {
+                    "title": "Teachers",
+                    "initiativeIds": [
+                        "accredited_trainer"
+                    ]
+                },
+                {
+                    "title": "Grade 10 - 13",
+                    "initiativeIds": [
+                        "exploration_day"
+                    ]
+                },
+                {
+                    "title": "Grade 1 - 9",
+                    "initiativeIds": [
+                        "techkids_clubs",
+                        "techkids_hackathons"
+                    ]
+                }
+            ]
+        }
+    ]
+}
