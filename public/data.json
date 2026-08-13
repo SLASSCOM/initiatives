@@ -198,6 +198,12 @@
             "forumId": "wtech",
             "isNew": false
         },
+        "hack_like_a_girl": {
+            "title": "Hack Like a Girl",
+            "description": "Hackathon for female undergraduates to build technical skills, collaborate, and pursue careers in tech.",
+            "forumId": "wtech",
+            "isNew": false
+        },
         "xcellerate_hackathon": {
             "title": "Xcellerate Hackathon",
             "description": "Hackathon for senior undergraduates that promotes entrepreneurship and innovation.",
@@ -311,7 +317,8 @@
                         "exploration_day",
                         "real_world_tech",
                         "virtual_internship",
-                        "xcellerate_hackathon"
+                        "xcellerate_hackathon",
+                        "hack_like_a_girl"
                     ]
                 },
                 {
@@ -322,7 +329,8 @@
                         "future_careers_bridge",
                         "industry_awareness",
                         "exploration_day",
-                        "stem_4_her"
+                        "stem_4_her",
+                        "hack_like_a_girl"
                     ]
                 }
             ]
