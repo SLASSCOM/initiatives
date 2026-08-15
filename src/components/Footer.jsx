@@ -1,9 +1,17 @@
 export default function Footer() {
   return (
-    <footer className="w-full border-t border-border-subtle/60 py-8 px-4 sm:px-6 lg:px-8 mt-auto">
-      <div className="max-w-[1400px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
+    <footer className="max-w-[1400px] mx-auto w-full mt-auto px-4 sm:px-6 lg:px-8">
+      <div className="border-t border-border-subtle/60 py-8 flex flex-col sm:flex-row items-center justify-between gap-4">
         <p className="text-sm font-medium text-text-secondary">
-          &copy; {new Date().getFullYear()} SLASSCOM
+          &copy; {new Date().getFullYear()}{' '}
+          <a
+            href="https://slasscom.lk"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="hover:text-brand-blue transition-colors hover:underline"
+          >
+            SLASSCOM
+          </a>
         </p>
         <a
           href="https://github.com/SLASSCOM/initiatives"
