@@ -1,6 +1,6 @@
-# SLASSCOM Talent Pillar Matrix
+# SLASSCOM Initiatives
 
-An interactive, responsive dashboard mapping SLASSCOM's Talent Pillar initiatives to target groups and industry segments.
+An interactive, responsive dashboard mapping SLASSCOM's initiatives to target groups and industry segments.
 
 ## Tech Stack
 - **Framework:** React + Vite

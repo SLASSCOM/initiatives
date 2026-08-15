@@ -1,4 +1,4 @@
-# SLASSCOM Talent Pillar - Site Design Guidelines
+# SLASSCOM Initiatives - Site Design Guidelines
 
 ## 1. Design Philosophy
 The site should mirror the primary SLASSCOM website: professional, clean, and highly scannable. Because we are displaying a dense matrix of information, whitespace and subtle demarcations are critical. The design relies on a "Card & Grid" architecture rather than traditional HTML tables to ensure mobile responsiveness and a modern feel.
@@ -28,7 +28,7 @@ Use modern, clean sans-serif fonts. If integrating via Google Fonts:
 ## 4. Layout Architecture
 The landing page should act as a holistic dashboard, structured hierarchically:
 
-1. **Top Navigation/Header:** Minimalist, featuring the SLASSCOM logo and the title "Talent Pillar".
+1. **Top Navigation/Header:** Minimalist, featuring the SLASSCOM logo and the title "SLASSCOM Initiatives".
 2. **Segment Containers (The Rows):** 
    * Each major segment (e.g., *IT/BPM, University, School*) is a full-width horizontal section.
    * Use a subtle top border or alternating background shades (`#FFFFFF` to `#F8F9FA`) to separate these segments visually.

@@ -1,11 +1,11 @@
 # Product Specification Document (spec.md)
 
-**Project Name:** SLASSCOM Talent Pillar Matrix
+**Project Name:** SLASSCOM Initiatives
 **Target Deployment:** GitHub Pages (Static Site)
 **Stack:** React (Vite), Tailwind CSS v4, Vanilla CSS (for animations/modals)
 
 ## 1. Product Overview
-A static, interactive web dashboard visualizing SLASSCOM’s Talent Pillar initiatives. It maps target groups (CXOs, Undergraduates, etc.) to industry segments and SLASSCOM forums.
+A static, interactive web dashboard visualizing SLASSCOM’s initiatives. It maps target groups (CXOs, Undergraduates, etc.) to industry segments and SLASSCOM forums.
 
 ## 2. Data Architecture (`data.json`)
 The application fetches a local `data.json` on load. The schema is relational:
