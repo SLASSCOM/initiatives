@@ -57,7 +57,7 @@ export default function InitiativeCard({ id, initiative, forum, supportingForums
                 style={{ backgroundColor: forum.color }}
               >
                 <span className="w-1.5 h-1.5 rounded-full bg-white/40 flex-shrink-0" />
-                {forum.name}
+                {forum.shortName || forum.name}
               </span>
             )}
             {supportingForums.map((supportForum) => (
@@ -67,7 +67,7 @@ export default function InitiativeCard({ id, initiative, forum, supportingForums
                 title={`Supported by ${supportForum.name}`}
               >
                 <span className="w-1.5 h-1.5 rounded-full bg-text-secondary/30 flex-shrink-0" />
-                {supportForum.name}
+                {supportForum.shortName || supportForum.name}
               </span>
             ))}
           </div>

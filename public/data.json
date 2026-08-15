@@ -51,28 +51,36 @@
             "title": "Compensation & Benefits Survey",
             "description": "Annual industry benchmark report on HR practices and remuneration.",
             "forumId": "hr",
-            "supportingForumIds": ["capacity"],
+            "supportingForumIds": [
+                "capacity"
+            ],
             "isNew": false
         },
         "nexttech_leadership": {
             "title": "NextTech Leadership Development",
             "description": "Leadership program tailored for experienced tech professionals.",
             "forumId": "academy",
-            "supportingForumIds": ["capacity"],
+            "supportingForumIds": [
+                "capacity"
+            ],
             "isNew": false
         },
         "professional_skills": {
             "title": "Professional Skills Program",
             "description": "Skill enhancement covering soft skills and professional etiquette.",
             "forumId": "academy",
-            "supportingForumIds": ["capacity"],
+            "supportingForumIds": [
+                "capacity"
+            ],
             "isNew": false
         },
         "academia_immersive": {
             "title": "Academia Immersive Program",
             "description": "Program to give university academics direct exposure to current industry practices.",
             "forumId": "capacity",
-            "supportingForumIds": ["hr"],
+            "supportingForumIds": [
+                "hr"
+            ],
             "isNew": false
         },
         "bridging_skill_gap": {
@@ -91,7 +99,10 @@
             "title": "Industry Personas",
             "description": "Career path mapping for early career professionals and undergraduates.",
             "forumId": "capacity",
-            "supportingForumIds": ["hr", "engineering"],
+            "supportingForumIds": [
+                "hr",
+                "engineering"
+            ],
             "isNew": true
         },
         "techkids_clubs": {
@@ -113,8 +124,8 @@
             "isNew": false
         },
         "wg_curriculum": {
-            "title": "Industry-Academia WG: Curriculum Revisions",
-            "description": "Working group focused on modernizing university IT curricula.",
+            "title": "Industry-Academia WG: Content, Delivery & Assessments",
+            "description": "Working group focused on modernizing university IT curriculum content, delivery methods, and assessments.",
             "forumId": "capacity",
             "isNew": true
         },
@@ -128,7 +139,9 @@
             "title": "Virtual Internship Platform",
             "description": "Remote internship opportunities for 3rd and 4th-year undergraduates.",
             "forumId": "academy",
-            "supportingForumIds": ["capacity"],
+            "supportingForumIds": [
+                "capacity"
+            ],
             "isNew": true
         },
         "future_careers_bridge": {
@@ -147,7 +160,9 @@
             "title": "Adaptable (AI-Native/ Forward-Deployed/ Product-minded) Engineer",
             "description": "Continuous learning program for modern engineering practices.",
             "forumId": "engineering",
-            "supportingForumIds": ["capacity"],
+            "supportingForumIds": [
+                "capacity"
+            ],
             "isNew": true
         },
         "real_world_tech": {
@@ -210,6 +225,12 @@
             "forumId": "ei",
             "isNew": false
         },
+        "xcellerate_accelerator": {
+            "title": "Xcellerate Accelerator",
+            "description": "Accelerator program to support and scale startup ecosystems and entrepreneurs.",
+            "forumId": "ei",
+            "isNew": false
+        },
         "academy_corporate": {
             "title": "SLASSCOM Academy Programs",
             "description": "Corporate training and upskilling programs offered by SLASSCOM Academy for professionals across industries.",
@@ -226,7 +247,9 @@
             "title": "Employability Skills Survey",
             "description": "Survey assessing the employability skills of computing graduates to identify gaps between academic preparation and industry expectations.",
             "forumId": "capacity",
-            "supportingForumIds": ["hr"],
+            "supportingForumIds": [
+                "hr"
+            ],
             "isNew": false
         },
         "grad_output_survey": {
@@ -245,7 +268,7 @@
     "segments": [
         {
             "id": "seg_it_bpm",
-            "title": "Knowledge & Innovation Industry (IT/BPM)",
+            "title": "Knowledge & Innovation (IT/BPM) Industry",
             "targetGroups": [
                 {
                     "title": "CXOs",
@@ -280,13 +303,26 @@
             ]
         },
         {
-            "id": "seg_other_industry",
-            "title": "Other Industry",
+            "id": "seg_ecosystem",
+            "title": "Broader Ecosystem & Community",
             "targetGroups": [
+                {
+                    "title": "Entrepreneurs",
+                    "initiativeIds": [
+                        "xcellerate_accelerator",
+                        "xcellerate_hackathon"
+                    ]
+                },
                 {
                     "title": "Corporate Professionals & Organizations",
                     "initiativeIds": [
                         "academy_corporate"
+                    ]
+                },
+                {
+                    "title": "General Public & Local Communities",
+                    "initiativeIds": [
+                        "national_initiatives"
                     ]
                 }
             ]
@@ -331,18 +367,6 @@
                         "exploration_day",
                         "stem_4_her",
                         "hack_like_a_girl"
-                    ]
-                }
-            ]
-        },
-        {
-            "id": "seg_citizen",
-            "title": "Citizen",
-            "targetGroups": [
-                {
-                    "title": "General Public & Local Communities",
-                    "initiativeIds": [
-                        "national_initiatives"
                     ]
                 }
             ]

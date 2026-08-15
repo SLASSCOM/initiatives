@@ -19,7 +19,7 @@ export default function TargetGroupColumn({ targetGroup, initiatives, forums, se
 
       {/* Cards Stack */}
       {hasCards ? (
-        <div className="grid grid-cols-[repeat(auto-fill,minmax(12rem,1fr))] gap-2.5">
+        <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 xl:grid-cols-5 gap-2.5">
           {targetGroup.initiativeIds.map((id, cardIndex) => {
             const initiative = initiatives[id]
             if (!initiative) return null

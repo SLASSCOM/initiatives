@@ -2,6 +2,7 @@ import { useState, useEffect } from 'react'
 import Header from './components/Header'
 import Matrix from './components/Matrix'
 import DetailModal from './components/DetailModal'
+import Footer from './components/Footer'
 
 function initiativeMatchesForum(initiative, forumId) {
   if (!initiative) return false
@@ -94,6 +95,8 @@ export default function App() {
           selectedForumId={selectedForumId}
         />
       </main>
+
+      <Footer />
 
       {/* Slide-over Modal */}
       <DetailModal
