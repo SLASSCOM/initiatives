@@ -16,8 +16,8 @@ The application fetches a local `data.json` on load. The schema is relational:
 ## 3. Layout & Components
 * **App/Layout:** Full-width matrix layout (`max-w-[1400px]`) centered on screen.
 * **Segment Rows:** Stacked vertically with alternating backgrounds.
-* **Target Group Columns:** Stacked vertically within segments, containing a wrapping grid of Initiative Cards.
-* **Initiative Cards:** Uniformly sized cards displaying the initiative title, forum chip, and "New" badge.
+* **Target Group Columns:** Stacked vertically within segments, containing a fluid JavaScript masonry grid (max 4 columns, 16px gutter).
+* **Initiative Cards:** Fluid-height cards featuring a 4px forum color accent strip, initiative title, forum chip, and "New" badge.
 * **Detail Modal (Slide-over):** Clicking an initiative opens a native `<dialog>` styled as a right-side slide-over drawer to display the full description over a dimmed backdrop.
 
 ## 4. Design System

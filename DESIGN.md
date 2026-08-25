@@ -33,15 +33,15 @@ The landing page should act as a holistic dashboard, structured hierarchically:
    * Each major segment (e.g., *IT/BPM, University, School*) is a full-width horizontal section.
    * Use a subtle top border or alternating background shades (`#FFFFFF` to `#F8F9FA`) to separate these segments visually.
 3. **Target Group Columns:**
-   * Within each Segment, display the Target Groups (e.g., *Academics, Undergraduates*) as distinct vertical columns or sub-sections using CSS Grid.
+   * Within each Segment, display the Target Groups (e.g., *Academics, Undergraduates*) as distinct vertical sections containing a fluid JavaScript masonry layout (max 4 columns, 16px gutter).
 4. **Initiative Cards:**
-   * Housed within the Target Group columns. 
+   * Housed within the Target Group masonry containers. 
 
 ## 5. Component: Initiative Card
 The card is the core interactive element. To keep the UI uncluttered, descriptions are hidden by default.
 
 **Visual Specs:**
-* **Border:** None or `1px solid #E2E8F0`.
+* **Border:** `1px solid #E2E8F0` with a prominent `4px solid [Forum Color]` left accent strip.
 * **Shadow:** Subtle drop shadow (`box-shadow: 0 2px 4px rgba(0,0,0,0.05)`).
 * **Hover State:** Elevate the card slightly (`transform: translateY(-2px); box-shadow: 0 4px 6px rgba(0,0,0,0.1)`) and change cursor to pointer.
 

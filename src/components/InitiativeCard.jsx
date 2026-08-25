@@ -7,12 +7,18 @@ export default function InitiativeCard({ id, initiative, forum, supportingForums
   ].filter(Boolean).join(' — ')
 
   const leadBorder = isLead && forum
-    ? { borderColor: forum.color, boxShadow: `0 0 0 1px ${forum.color}` }
-    : undefined
+    ? {
+        borderLeftColor: forum.color,
+        borderColor: forum.color,
+        boxShadow: `0 0 0 1px ${forum.color}, 0 4px 12px ${forum.color}20`
+      }
+    : forum?.color
+      ? { borderLeftColor: forum.color }
+      : undefined
 
   return (
     <div
-      className={`relative group transition-[opacity,filter] duration-300 ${
+      className={`relative group transition-[opacity,filter] duration-300 w-full ${
         isDimmed ? 'z-0 opacity-30 grayscale pointer-events-none' : 'z-10'
       }`}
     >
@@ -21,14 +27,14 @@ export default function InitiativeCard({ id, initiative, forum, supportingForums
         type="button"
         onClick={isDimmed ? undefined : onClick}
         aria-disabled={isDimmed}
-        className={`card-animate relative w-full h-full text-left rounded-xl p-3.5 sm:p-4 transition-[transform,box-shadow,border-color,border-width,background-color] duration-200 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue ${
+        className={`card-animate relative w-full text-left rounded-xl p-3.5 sm:p-4 transition-all duration-200 ease-out focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue border-l-4 ${
           isDimmed
-            ? 'bg-bg-card border border-border-subtle/60 cursor-default'
+            ? 'bg-bg-card border-y border-r border-border-subtle/40 border-l-border-subtle/50 cursor-default'
             : isLead
               ? 'bg-bg-card border-2 cursor-pointer hover:-translate-y-0.5'
               : isSelected
-                ? 'bg-brand-blue/5 border border-brand-blue/40 shadow-inner cursor-pointer'
-                : 'bg-bg-card border border-border-subtle/80 hover:-translate-y-0.5 hover:shadow-lg hover:shadow-brand-blue/5 hover:border-brand-blue/20 cursor-pointer'
+                ? 'bg-brand-blue/5 border-y border-r border-brand-blue/40 shadow-inner cursor-pointer'
+                : 'bg-bg-card border border-border-subtle/70 shadow-xs hover:-translate-y-0.5 hover:shadow-md hover:shadow-brand-blue/5 hover:border-slate-300 cursor-pointer'
         }`}
         style={{ animationDelay: `${animationDelay}s`, ...leadBorder }}
         aria-label={ariaLabel}
