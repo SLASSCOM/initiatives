@@ -1,6 +1,6 @@
 {
     "metadata": {
-        "lastUpdated": "2026-08-13",
+        "lastUpdated": "2026-08-26",
         "version": "1.0.0"
     },
     "forums": {
@@ -29,6 +29,11 @@
             "shortName": "WTech",
             "color": "#E83E8C"
         },
+        "sustainability": {
+            "name": "Sustainability Forum & SLASSCOM Foundation",
+            "shortName": "Sustainability",
+            "color": "#059669"
+        },
         "academy": {
             "name": "SLASSCOM Academy",
             "shortName": "Academy",
@@ -38,18 +43,35 @@
             "name": "Membership",
             "shortName": "Membership",
             "color": "#E31837"
+        },
+        "bnc": {
+            "name": "Brand & Communications",
+            "shortName": "BNC",
+            "color": "#F59E0B"
         }
     },
     "initiatives": {
         "cxo_breakfasts": {
-            "title": "CXO Breakfasts",
-            "description": "Exclusive networking and knowledge-sharing sessions for C-level executives in the IT/BPM sector.",
+            "title": "CXO Breakfast Meetings",
+            "description": "Quarterly networking and knowledge-sharing breakfast roundtables for C-level executives in the IT/BPM sector.",
+            "forumId": "membership",
+            "isNew": false
+        },
+        "member_connects": {
+            "title": "Member Connects",
+            "description": "Physical and virtual connection sessions hosted alongside SLASSCOM Board and General Council leadership to strengthen member relationships and collaboration.",
+            "forumId": "membership",
+            "isNew": false
+        },
+        "tgit": {
+            "title": "Thank God It’s Thursday (TGIT)",
+            "description": "Bi-monthly informal networking and social engagement evenings bringing together member companies, industry leaders, and tech professionals.",
             "forumId": "membership",
             "isNew": false
         },
         "comp_ben_survey": {
-            "title": "Compensation & Benefits Survey",
-            "description": "Annual industry benchmark report on HR practices and remuneration.",
+            "title": "Compensation & Benefits Survey & Report",
+            "description": "Comprehensive industry benchmark report on salaries, benefits, and workforce trends across Sri Lanka’s IT/BPM sector, incorporating AI job families, skill-based pay premiums, and talent competitiveness.",
             "forumId": "hr",
             "supportingForumIds": [
                 "capacity"
@@ -57,11 +79,12 @@
             "isNew": false
         },
         "nexttech_leadership": {
-            "title": "NextTech Leadership Development",
-            "description": "Leadership program tailored for experienced tech professionals.",
+            "title": "NextTech Leadership Development Program",
+            "description": "Leadership and middle-manager development program coaching tech leaders and HR professionals to build AI-ready talent and adapt to evolving leadership roles.",
             "forumId": "academy",
             "supportingForumIds": [
-                "capacity"
+                "capacity",
+                "hr"
             ],
             "isNew": false
         },
@@ -76,7 +99,7 @@
         },
         "academia_immersive": {
             "title": "Academia Immersive Program",
-            "description": "Program to give university academics direct exposure to current industry practices.",
+            "description": "Immersive industrial placement and exposure program giving university academics direct hands-on experience with modern industry practices, architectures, and tools.",
             "forumId": "capacity",
             "supportingForumIds": [
                 "hr"
@@ -85,19 +108,19 @@
         },
         "bridging_skill_gap": {
             "title": "Bridging the Skill Gap",
-            "description": "Targeted interventions to align senior undergraduate skills with industry demands.",
+            "description": "Targeted physical and virtual intervention workshops designed to bridge specific technical and practical competency gaps between university curricula and industry needs.",
             "forumId": "capacity",
             "isNew": false
         },
         "exploration_day": {
             "title": "Regional Explorations Days",
-            "description": "Open days for academics, students, and schools to explore tech industry environments.",
+            "description": "Regional outreach and exploration open days connecting school students, undergraduates, and academics with leading tech companies and regional innovation hubs.",
             "forumId": "capacity",
             "isNew": false
         },
         "industry_personas": {
             "title": "Industry Personas",
-            "description": "Career path mapping for early career professionals and undergraduates.",
+            "description": "Comprehensive career and learning pathway mapping defining industry-aligned competencies, learner personas, and skill requirements for undergraduates and early career talent.",
             "forumId": "capacity",
             "supportingForumIds": [
                 "hr",
@@ -107,37 +130,37 @@
         },
         "techkids_clubs": {
             "title": "TechKids Code Clubs",
-            "description": "Grassroots coding clubs targeting children from grades 1-9.",
+            "description": "Grassroots school coding clubs and free community coding classes (grades 1–9) delivering foundational programming and problem-solving skills.",
             "forumId": "capacity",
             "isNew": false
         },
         "techkids_hackathons": {
             "title": "TechKids Hackathons",
-            "description": "Competitive coding and problem-solving events for school children.",
+            "description": "Competitive coding challenges and hackathons for school children to cultivate computational thinking, innovation, and teamwork.",
             "forumId": "capacity",
             "isNew": false
         },
         "accredited_trainer": {
-            "title": "SLASSCOM Accredited Trainer",
-            "description": "Train-the-trainer program empowering school teachers with modern IT education tools.",
+            "title": "TechKids Accredited Trainer Program",
+            "description": "Train-the-trainer certification empowering school teachers and facilitators with modern computing pedagogy, revised curricula, and interactive tools.",
             "forumId": "capacity",
             "isNew": false
         },
         "wg_curriculum": {
             "title": "Industry-Academia WG: Content, Delivery & Assessments",
-            "description": "Working group focused on modernizing university IT curriculum content, delivery methods, and assessments.",
+            "description": "Industry-academia working group focused on modernizing university IT curriculum content, delivery methods, and assessments to match industry demands.",
             "forumId": "capacity",
             "isNew": true
         },
         "wg_industry_exp": {
             "title": "Industry-Academia WG: Industry Experiences",
-            "description": "Working group facilitating industrial placements and research for academics.",
+            "description": "Industry-academia working group facilitating academic industrial attachments, collaborative research, and final-year project mentorship.",
             "forumId": "capacity",
             "isNew": true
         },
         "virtual_internship": {
             "title": "Virtual Internship Platform",
-            "description": "Remote internship opportunities for 3rd and 4th-year undergraduates.",
+            "description": "Remote internship platform and quality framework providing 3rd and 4th-year undergraduates with structured real-world project experience and professional industry interaction.",
             "forumId": "academy",
             "supportingForumIds": [
                 "capacity"
@@ -146,94 +169,159 @@
         },
         "future_careers_bridge": {
             "title": "Future Careers BRIDGE",
-            "description": "Foundational tech competency program for early undergraduates and vocational students.",
+            "description": "Integrated career guidance and foundational tech learning platform (powered by LearnWorlds/Academy) connecting students to structured technology career pathways and industry opportunities.",
             "forumId": "capacity",
+            "supportingForumIds": [
+                "academy"
+            ],
             "isNew": false
         },
         "industry_awareness": {
             "title": "Industry Awareness Sessions",
-            "description": "Seminars introducing early graduates to the realities of the IT/BPM sector.",
+            "description": "Orientation and seminar sessions introducing early-stage undergraduates to IT/BPM career paths, emerging tech domains, and global opportunities.",
             "forumId": "capacity",
             "isNew": false
         },
         "adaptable_engineer": {
-            "title": "Adaptable (AI-Native/ Forward-Deployed/ Product-minded) Engineer",
-            "description": "Continuous learning program for modern engineering practices.",
-            "forumId": "engineering",
+            "title": "Adaptable (AI-Native/ Forward-Deployed/ Product-minded) Engineer Program",
+            "description": "Continuous learning program designed to develop AI-ready, forward-deployed, and product-minded engineering talent with strong adaptability and global technical skills.",
+            "forumId": "academy",
             "supportingForumIds": [
+                "engineering",
                 "capacity"
             ],
             "isNew": true
         },
         "real_world_tech": {
             "title": "Real-World Tech Initiative",
-            "description": "A virtual workshop series of online forums led by industry experts for young engineers, fresh graduates, and newcomers, focusing on emerging topics.",
+            "description": "Practitioner-led technical sessions designed to enhance real-world engineering knowledge, practical skills, and industry exposure for early career engineers and graduates.",
             "forumId": "engineering",
+            "supportingForumIds": [
+                "capacity"
+            ],
             "isNew": false
         },
         "tech_hour": {
             "title": "Tech Hour",
-            "description": "A dynamic platform for exchanging ideas, featuring stand-up presentations by young professionals and discussions by industry veterans on emerging trends.",
+            "description": "Continuous knowledge exchange and professional networking platform featuring technical talks and discussions by industry veterans and emerging practitioners on trending technologies.",
             "forumId": "engineering",
             "isNew": false
         },
         "hr_summit": {
             "title": "People Summit",
-            "description": "Annual gathering of HR professionals focusing on talent retention and growth.",
+            "description": "Premier HR and leadership conference driving transformational leadership, future-ready workplace culture, and building AI-ready talent across the tech sector.",
             "forumId": "hr",
             "isNew": false
         },
+        "mental_health_wellness": {
+            "title": "Mental Health & Wellbeing Initiative",
+            "description": "Industry-wide platform promoting psychological safety, employee assistance counselling (EAP) networks, and resilience workshops to navigate AI-driven workplace transformation.",
+            "forumId": "hr",
+            "isNew": true
+        },
         "quality_summit": {
-            "title": "Quality Summit",
-            "description": "Conference driven by the Quality Forum focusing on QA and engineering standards.",
+            "title": "Governance Excellence Summit (Quality)",
+            "description": "Flagship summit and targeted workshops strengthening engineering excellence, software quality standards, and governance capabilities across the industry.",
             "forumId": "engineering",
             "isNew": false
         },
         "ai_summit": {
             "title": "AI Asia Summit",
-            "description": "Premier event focusing on Artificial Intelligence adoption and innovation.",
+            "description": "Premier international conference driving Artificial Intelligence adoption, AI engineering excellence, and industry innovation across the region.",
             "forumId": "engineering",
             "isNew": false
         },
+        "startup_tech_support": {
+            "title": "Engineering & Technology Support Ecosystem for Start-ups",
+            "description": "Provides technical engineering guidance, advisory support, and practitioner-led workshops to help start-ups overcome product architecture challenges and build robust tech solutions.",
+            "forumId": "engineering",
+            "supportingForumIds": [
+                "ei"
+            ],
+            "isNew": true
+        },
+        "ai_engineering_rnd": {
+            "title": "AI Engineering R&D & Industry Innovation Support",
+            "description": "Fosters AI engineering research, experimentation, and commercialisation through an AI Sandbox environment, applied R&D challenges, and matchmaking connecting industry, universities, start-ups, and investors.",
+            "forumId": "engineering",
+            "supportingForumIds": [
+                "ei",
+                "capacity"
+            ],
+            "isNew": true
+        },
         "wtech_mentoring": {
             "title": "WTech Mentoring Program",
-            "description": "Mentorship pairing for aspiring female tech entrepreneurs.",
+            "description": "Structured mentorship pairing aspiring female tech entrepreneurs and professionals with industry leaders for guidance and career growth.",
             "forumId": "wtech",
             "isNew": false
         },
         "wtech_conference": {
             "title": "Women in Tech Conference",
-            "description": "Annual conference bringing together senior women in technology to share leadership insights, industry perspectives, and pathways for advancing women in the sector.",
+            "description": "Flagship annual conference bringing together women leaders and professionals in technology, focusing on career transformation, AI adoption, and advancing female leadership.",
             "forumId": "wtech",
+            "isNew": false
+        },
+        "wtech_leadership": {
+            "title": "Women Senior Leadership Program",
+            "description": "Executive development program empowering women in tech with AI readiness, data-driven decision-making, strategic board-level competencies, and leadership presence.",
+            "forumId": "wtech",
+            "supportingForumIds": [
+                "academy"
+            ],
+            "isNew": true
+        },
+        "she_returns": {
+            "title": "She Returns",
+            "description": "Career returnship and transition program supporting women returning to the IT/BPM workforce after career breaks through upskilling, mentorship, and industry placements.",
+            "forumId": "wtech",
+            "supportingForumIds": [
+                "hr"
+            ],
+            "isNew": false
+        },
+        "fast_forward": {
+            "title": "Fast Forward (Women Technopreneurs)",
+            "description": "Dedicated accelerator program empowering women-led tech startups through capability-building, AI technology integration, mentoring, and access to funding.",
+            "forumId": "wtech",
+            "supportingForumIds": [
+                "ei"
+            ],
             "isNew": false
         },
         "stem_4_her": {
             "title": "STEM 4 HER",
-            "description": "Inspires girls to pursue STEM subjects and build a pathway into the IT industry.",
+            "description": "Grassroots initiative inspiring schoolgirls to pursue STEM and IT streams, incorporating AI automation awareness and hands-on problem-solving.",
             "forumId": "wtech",
             "isNew": false
         },
         "hack_like_a_girl": {
             "title": "Hack Like a Girl",
-            "description": "Hackathon for female undergraduates to build technical skills, collaborate, and pursue careers in tech.",
+            "description": "Premier all-female hackathon for university undergraduates to build technical innovation, problem-solving skills, and pathways into tech careers.",
             "forumId": "wtech",
             "isNew": false
         },
         "xcellerate_hackathon": {
             "title": "Xcellerate Hackathon",
-            "description": "Hackathon for senior undergraduates that promotes entrepreneurship and innovation.",
+            "description": "National ideation and problem-solving hackathon inspiring undergraduates and aspiring founders to build innovative tech solutions and enter the startup pipeline.",
             "forumId": "ei",
             "isNew": false
         },
         "xcellerate_accelerator": {
             "title": "Xcellerate Accelerator",
-            "description": "Accelerator program to support and scale startup ecosystems and entrepreneurs.",
+            "description": "Stage-based acceleration program providing structured mentoring, product validation, investor readiness, and market access to scale emerging startups.",
+            "forumId": "ei",
+            "isNew": false
+        },
+        "snia": {
+            "title": "National Ingenuity Awards (SNIA)",
+            "description": "Sri Lanka’s premier national awards platform recognizing and celebrating transformative technological innovations, commercial products, and entrepreneurial ingenuity across schools, universities, startups, and corporates.",
             "forumId": "ei",
             "isNew": false
         },
         "academy_corporate": {
-            "title": "SLASSCOM Academy Programs",
-            "description": "Corporate training and upskilling programs offered by SLASSCOM Academy for professionals across industries.",
+            "title": "Academy Programs for Non-IT Companies",
+            "description": "Corporate training and upskilling programs offered by SLASSCOM Academy for professionals across industries. Enabling non-IT companies to accelerate AI adoption and digital transformation.",
             "forumId": "academy",
             "isNew": false
         },
@@ -245,7 +333,7 @@
         },
         "employability_skills_survey": {
             "title": "Employability Skills Survey",
-            "description": "Survey assessing the employability skills of computing graduates to identify gaps between academic preparation and industry expectations.",
+            "description": "Benchmark survey assessing the employability skills of computing graduates to identify hard and soft skill gaps between academic preparation and employer expectations.",
             "forumId": "capacity",
             "supportingForumIds": [
                 "hr"
@@ -254,14 +342,44 @@
         },
         "grad_output_survey": {
             "title": "Computing Graduate Output Survey",
-            "description": "Annual survey tracking the output and employment outcomes of computing graduates from Sri Lankan universities.",
+            "description": "Industry intelligence survey tracking the output, specializations, and employment trends of computing graduates from Sri Lankan universities.",
             "forumId": "capacity",
             "isNew": false
         },
         "ugc_sc_computing": {
             "title": "UGC SC Computing Engagements",
-            "description": "SLASSCOM engagements with the University Grants Commission Standing Committee on Computing to align higher-education computing programmes with industry needs.",
+            "description": "Strategic engagements with the University Grants Commission (UGC) Standing Committee on Computing to align higher-education computing curricula with global industry standards.",
             "forumId": "capacity",
+            "isNew": false
+        },
+        "megamind": {
+            "title": "MegaMind",
+            "description": "SLASSCOM's premier corporate quiz championship — the 'Battle of the Brains' — fostering mental agility, problem-solving, and intellectual engagement across the tech industry.",
+            "forumId": "bnc",
+            "isNew": false
+        },
+        "fithit": {
+            "title": "Fit Hit",
+            "description": "Industry-wide physical wellness drive encouraging active and healthy lifestyles across tech professionals through fitness challenges, wellness sessions, and a flagship 5KM run/walk.",
+            "forumId": "bnc",
+            "isNew": false
+        },
+        "ctrl_alt_rock": {
+            "title": "CTRL + ALT + ROCK",
+            "description": "Premier creative music and battle-of-the-bands festival bringing together industry talent to showcase artistic expression, musical performance, and camaraderie.",
+            "forumId": "bnc",
+            "isNew": false
+        },
+        "accessibility_lab": {
+            "title": "Accessibility Testing Lab & Inclusive Employability Centre",
+            "description": "Flagship inclusive innovation initiative operating a specialized accessibility QA testing lab that delivers digital accessibility services for member projects while facilitating employment and skills training for persons with disabilities.",
+            "forumId": "sustainability",
+            "isNew": false
+        },
+        "esg_dashboard": {
+            "title": "ESG Industry Dashboard",
+            "description": "Industry-wide ESG benchmarking platform and reporting framework tracking member sustainability performance to position Sri Lanka as a responsible, Green IT/BPM destination.",
+            "forumId": "sustainability",
             "isNew": false
         }
     },
@@ -274,7 +392,13 @@
                     "title": "CXOs",
                     "initiativeIds": [
                         "cxo_breakfasts",
-                        "comp_ben_survey"
+                        "member_connects",
+                        "tgit",
+                        "comp_ben_survey",
+                        "hr_summit",
+                        "wtech_leadership",
+                        "mental_health_wellness",
+                        "esg_dashboard"
                     ]
                 },
                 {
@@ -284,9 +408,19 @@
                         "hr_summit",
                         "quality_summit",
                         "ai_summit",
+                        "ai_engineering_rnd",
                         "tech_hour",
+                        "tgit",
+                        "megamind",
+                        "fithit",
+                        "ctrl_alt_rock",
+                        "snia",
+                        "wtech_leadership",
+                        "she_returns",
                         "wtech_mentoring",
-                        "wtech_conference"
+                        "wtech_conference",
+                        "mental_health_wellness",
+                        "accessibility_lab"
                     ]
                 },
                 {
@@ -297,7 +431,12 @@
                         "professional_skills",
                         "industry_personas",
                         "real_world_tech",
-                        "tech_hour"
+                        "tech_hour",
+                        "megamind",
+                        "fithit",
+                        "ctrl_alt_rock",
+                        "mental_health_wellness",
+                        "accessibility_lab"
                     ]
                 }
             ]
@@ -310,19 +449,29 @@
                     "title": "Entrepreneurs",
                     "initiativeIds": [
                         "xcellerate_accelerator",
-                        "xcellerate_hackathon"
+                        "xcellerate_hackathon",
+                        "startup_tech_support",
+                        "ai_engineering_rnd",
+                        "snia",
+                        "fast_forward",
+                        "wtech_mentoring",
+                        "she_returns"
                     ]
                 },
                 {
                     "title": "Corporate Professionals & Organizations",
                     "initiativeIds": [
-                        "academy_corporate"
+                        "academy_corporate",
+                        "mental_health_wellness",
+                        "esg_dashboard",
+                        "accessibility_lab"
                     ]
                 },
                 {
                     "title": "General Public & Local Communities",
                     "initiativeIds": [
-                        "national_initiatives"
+                        "national_initiatives",
+                        "accessibility_lab"
                     ]
                 }
             ]
@@ -341,7 +490,8 @@
                         "employability_skills_survey",
                         "grad_output_survey",
                         "industry_personas",
-                        "ugc_sc_computing"
+                        "ugc_sc_computing",
+                        "ai_engineering_rnd"
                     ]
                 },
                 {
@@ -354,6 +504,7 @@
                         "real_world_tech",
                         "virtual_internship",
                         "xcellerate_hackathon",
+                        "snia",
                         "hack_like_a_girl"
                     ]
                 },
@@ -385,7 +536,8 @@
                     "title": "Grade 10 - 13",
                     "initiativeIds": [
                         "exploration_day",
-                        "stem_4_her"
+                        "stem_4_her",
+                        "snia"
                     ]
                 },
                 {
