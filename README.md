@@ -23,8 +23,11 @@ An interactive, responsive dashboard mapping SLASSCOM's initiatives to target gr
 
 ## Architecture
 - `public/data.json`: The single source of truth for all segments, target groups, and initiatives. Edit this file to update the matrix content.
-- `src/components/`: Contains all React components (Header, Matrix, SegmentRow, TargetGroupColumn, InitiativeCard, DetailModal).
-- `src/index.css`: Contains Tailwind configuration and custom animations/dialog styling.
+- `src/router.js`: Lightweight History-API router supporting standalone sub-pages under `/initiatives/` (with GitHub Pages `404.html` fallback).
+- `src/components/`: Shared React components (`Header`, `Footer`, `Matrix`, `SegmentRow`, `TargetGroupColumn`, `InitiativeCard`, `DetailModal`).
+- `src/pages/`: Standalone initiative pages sharing the site header and footer (e.g. `CompensationBenefitsReportPage.jsx` at `/initiatives/compensation-benefits-report`).
+- `src/content/`: Structured content files for standalone initiative pages.
+- `src/index.css`: Tailwind v4 theme tokens, animations, dialog styling, and responsive report page styles.
 
 ## Documentation
 - `SPEC.md`: Technical specification and data schema.

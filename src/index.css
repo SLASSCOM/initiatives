@@ -11,12 +11,20 @@
   --color-border-subtle: #E2E8F0;
   --color-badge-new: #F59E0B;
   --color-badge-new-bg: #FEF3C7;
+  --color-hr-forum: #F26522;
+  --color-report-accent: #FDBA74;
 
   --font-heading: 'Montserrat', system-ui, sans-serif;
   --font-body: 'Inter', system-ui, sans-serif;
 }
 
 /* ─── Base ─── */
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
 body {
   font-family: var(--font-body);
   color: var(--color-text-primary);
@@ -74,6 +82,181 @@ dialog.detail-modal::backdrop {
   background-color: rgba(12, 35, 64, 0.5);
 }
 
+/* ─── Report pages (e.g. /compensation-benefits-report) ─── */
+.report-hero {
+  background:
+    radial-gradient(60rem 30rem at 85% 10%, rgba(46, 48, 102, 0.9), transparent 60%),
+    radial-gradient(40rem 24rem at 0% 100%, rgba(242, 101, 34, 0.14), transparent 60%),
+    var(--color-brand-blue);
+}
+
+.report-card {
+  background: var(--color-bg-card);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: 1rem;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.report-cover {
+  box-shadow:
+    0 30px 60px -20px rgba(0, 0, 0, 0.6),
+    0 0 0 1px rgba(255, 255, 255, 0.08);
+  transform: perspective(1200px) rotateY(-8deg) rotateX(2deg);
+  transition: transform 0.4s ease;
+}
+
+.report-cover:hover {
+  transform: perspective(1200px) rotateY(0deg) rotateX(0deg);
+}
+
+/* Methodology timeline: vertical line on mobile, horizontal on desktop */
+.report-timeline-step::before {
+  content: "";
+  position: absolute;
+  background: var(--color-border-subtle);
+  left: 19px;
+  top: 40px;
+  bottom: 0;
+  width: 2px;
+}
+
+.report-timeline-step:last-child::before {
+  display: none;
+}
+
+@media (min-width: 64rem) {
+  .report-timeline-step::before {
+    left: 48px;
+    right: -1.25rem;
+    top: 19px;
+    bottom: auto;
+    width: auto;
+    height: 2px;
+  }
+}
+
+/* Fanned stack of sample report pages */
+.report-pages {
+  display: grid;
+  grid-template-columns: repeat(var(--n, 1), minmax(0, 1fr));
+  align-items: center;
+  width: 100%;
+  max-width: 26rem;
+}
+
+.report-pages[data-count="2"] { --n: 2; }
+.report-pages[data-count="3"] { --n: 3; }
+
+.report-page {
+  width: 100%;
+  height: auto;
+  box-shadow: 0 12px 24px -10px rgba(21, 19, 54, 0.35);
+  transition: transform 0.3s ease;
+}
+
+.report-pages[data-count="2"] .report-page:nth-child(1) { transform: rotate(-4deg) translateX(8%); }
+.report-pages[data-count="2"] .report-page:nth-child(2) { transform: rotate(4deg) translateX(-8%); }
+.report-pages[data-count="3"] .report-page:nth-child(1) { transform: rotate(-6deg) translateX(18%) scale(0.92); }
+.report-pages[data-count="3"] .report-page:nth-child(2) { position: relative; z-index: 1; transform: scale(1.08); }
+.report-pages[data-count="3"] .report-page:nth-child(3) { transform: rotate(6deg) translateX(-18%) scale(0.92); }
+.report-pages .report-page:hover { position: relative; z-index: 2; }
+
+/* Availability table: responsive, stacks into cards in narrow containers */
+.availability-wrap {
+  overflow-x: auto;
+  container-type: inline-size;
+}
+
+.availability-table {
+  border-collapse: separate;
+  border-spacing: 0;
+}
+
+.availability-table th,
+.availability-table td {
+  padding: 0.9rem 1.25rem;
+  text-align: center;
+  border-bottom: 1px solid var(--color-border-subtle);
+}
+
+.availability-table thead th {
+  background: var(--color-brand-blue);
+  color: #fff;
+  font-family: var(--font-heading);
+  font-size: 0.8rem;
+  font-weight: 700;
+}
+
+.availability-table th:first-child {
+  text-align: start;
+}
+
+.availability-table tbody th {
+  font-weight: 600;
+  color: var(--color-text-primary);
+}
+
+.availability-table tbody tr:last-child > * {
+  border-bottom: none;
+}
+
+.availability-table tbody tr:nth-child(even) > * {
+  background: var(--color-bg-primary);
+}
+
+@container (width < 600px) {
+  .availability-table,
+  .availability-table tbody,
+  .availability-table tr,
+  .availability-table th,
+  .availability-table td {
+    display: block;
+  }
+
+  .availability-table thead {
+    display: none;
+  }
+
+  .availability-table tbody tr {
+    border-bottom: 1px solid var(--color-border-subtle);
+  }
+
+  .availability-table tbody tr:nth-child(even) > * {
+    background: transparent;
+  }
+
+  .availability-table tbody th {
+    border-bottom: none;
+    padding-bottom: 0.25rem;
+    font-family: var(--font-heading);
+    color: var(--color-brand-blue);
+  }
+
+  .availability-table td {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    border-bottom: none;
+    padding-block: 0.4rem;
+    text-align: end;
+  }
+
+  .availability-table td:last-child {
+    padding-bottom: 1rem;
+  }
+
+  .availability-table td::before {
+    color: var(--color-text-secondary);
+    font-size: 0.8rem;
+    text-align: start;
+  }
+
+  .availability-table td:nth-child(2)::before { content: var(--label-2); }
+  .availability-table td:nth-child(3)::before { content: var(--label-3); }
+  .availability-table td:nth-child(4)::before { content: var(--label-4); }
+}
+
 /* ─── Reduced motion ─── */
 @media (prefers-reduced-motion: reduce) {
   .card-animate {
@@ -82,6 +265,11 @@ dialog.detail-modal::backdrop {
 
   .badge-pulse {
     animation: none;
+  }
+
+  .report-cover,
+  .report-page {
+    transition: none;
   }
 }
 
