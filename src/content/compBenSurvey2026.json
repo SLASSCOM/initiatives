@@ -1,0 +1,406 @@
+{
+  "meta": {
+    "title": "Compensation and Benefits Report 2026",
+    "industry": "Sri Lanka IT & BPM Industry",
+    "edition": "Released November 2026",
+    "fullTitle": "SLASSCOM Sri Lanka IT & BPM Industry Compensation and Benefits Report 2026",
+    "initiativeId": "compensation-benefits-report"
+  },
+  "hero": {
+    "eyebrow": "Sri Lanka IT & BPM Industry",
+    "titleLines": [
+      "Compensation and",
+      "Benefits Report"
+    ],
+    "year": "2026",
+    "edition": "Released November 2026",
+    "partnerLabel": "Technical Partner",
+    "cover": {
+      "src": "compensation-benefits-report/report-cover.jpg",
+      "alt": "Cover of the SLASSCOM Sri Lanka IT & BPM Industry Compensation and Benefits Report 2026, November 2026, by SLASSCOM and Deloitte",
+      "width": 636,
+      "height": 900
+    }
+  },
+  "understanding": {
+    "title": "Understanding the Survey",
+    "items": [
+      {
+        "icon": "target",
+        "lead": "The only market survey",
+        "text": "dedicated to Sri Lanka’s IT and BPM sector."
+      },
+      {
+        "icon": "lock",
+        "lead": "Exclusive",
+        "text": "access to Compensation & Benefits data and deeper analytics."
+      },
+      {
+        "icon": "chart",
+        "lead": "",
+        "text": "Enables smarter talent strategies, supports decisions around competitive pay, smarter workforce planning."
+      }
+    ]
+  },
+  "partners": [
+    {
+      "name": "SLASSCOM",
+      "logo": "slasscom-logo-WHITE--1536x294.webp",
+      "prefix": "Serves as the",
+      "role": "Industry convener and champion",
+      "text": "Driving participation and providing sector-relevant insights."
+    },
+    {
+      "name": "Deloitte",
+      "logo": "compensation-benefits-report/deloitte-logo-white.png",
+      "prefix": "Serves as the",
+      "role": "Technical Partner & Survey Facilitator",
+      "text": "Providing data-driven insights into compensation and benefits in the IT BPM Industry."
+    }
+  ],
+  "scopeObjectives": {
+    "title": "Survey scope and objectives",
+    "scopeTitle": "Scope of the survey",
+    "scope": [
+      "Includes employees geographically based in Sri Lanka",
+      "Assess compensation and benefits for comparable roles across participating companies and compile aggregated industry benchmarks.",
+      "Provide guidance for cost escalation estimates for the coming year to support workforce planning, talent acquisition, and reward strategy decisions."
+    ],
+    "objectivesTitle": "Objectives",
+    "objectives": [
+      "Benchmark the salary and benefits offered to staff at comparable positions.",
+      "Provide a platform for IT and BPM companies to study the Sri Lankan market practices around compensation and benefits in a cost effective and relevant manner.",
+      "Offer market references for industry participants to structure their respective total rewards schemes.",
+      "Present insights into current trends in compensation practices, prevailing HR focus areas and talent trends in the IT and BPM industry."
+    ]
+  },
+  "methodology": {
+    "title": "Study methodology: launch to report",
+    "steps": [
+      {
+        "date": "14 SEP",
+        "title": "Launch survey",
+        "text": "Share survey templates and onboard participants."
+      },
+      {
+        "date": "24 SEP",
+        "title": "Collect data",
+        "text": "Collect benchmark data using the survey template. Use one-to-one interviews and an online questionnaire for qualitative findings. Guide participants through the template in webinars."
+      },
+      {
+        "date": "13 NOV",
+        "title": "Analyse",
+        "text": "Review compensation and benefits data, then analyse the combined results for trends."
+      },
+      {
+        "date": "28 NOV",
+        "title": "Report",
+        "text": "Publish the final report."
+      },
+      {
+        "date": "30 NOV",
+        "title": "Awareness session",
+        "text": "Share survey highlights."
+      }
+    ]
+  },
+  "whatsNew": {
+    "title": "What’s new this year",
+    "items": [
+      "Addition of roles to AI/ML track",
+      "Compensation data related to Port City Established IT / BPM companies",
+      "Indicative fee ranges for selected job roles under alternative compensation models",
+      "Insights on IT / BPM landscape – restructuring efforts, emerging roles & skills, impact of AI",
+      "Salary increments by pay positioning",
+      "Continued focus on workplace well-being, learning & development investments, benefits and talent management strategies"
+    ]
+  },
+  "coverage": {
+    "title": "2026 Survey Report Coverage",
+    "keyPoints": {
+      "title": "Key Points to Note",
+      "items": [
+        {
+          "highlight": "35 Job families",
+          "text": "are included for analysis regardless of the company classification as IT, BPM or dual sector."
+        },
+        {
+          "text": "Pay components that were expected to be regular payments are included in the analysis; one-off or non-recurring payments excluded."
+        },
+        {
+          "text": "Support function jobs were analysed combining both IT and BPM companies."
+        },
+        {
+          "highlight": "267 Job positions",
+          "text": "with corresponding data points. Sector-wise breakdown:",
+          "breakdown": [
+            {
+              "value": "214",
+              "label": "IT job positions"
+            },
+            {
+              "value": "40",
+              "label": "BPM job positions"
+            },
+            {
+              "value": "58",
+              "label": "Support Function job positions"
+            }
+          ]
+        },
+        {
+          "highlight": "Alternative compensation models:",
+          "text": "The report provides indicative fee ranges."
+        }
+      ]
+    },
+    "otherInsights": {
+      "title": "Other insights covered",
+      "groups": [
+        {
+          "title": "Talent management",
+          "items": [
+            "Top HR concerns identified by participants",
+            "Entry level hires and internship opportunities",
+            "Attraction and retention strategies",
+            "Investment in continuous learning and enablement",
+            "Succession Planning",
+            "Interventions to identify Top and Critical Talent"
+          ]
+        },
+        {
+          "title": "Pay and workplace practices",
+          "items": [
+            "Flexible work practices",
+            "Compensation strategies for 2027",
+            "Salary revisions",
+            "Workplace wellness and family support",
+            "Multi-generational well-being"
+          ]
+        },
+        {
+          "title": "Skills and capabilities",
+          "items": [
+            "Moving to skill-based organisations",
+            "Adopting a skills framework",
+            "Emerging and essential technical skills",
+            "Top skills for AI/ ML roles and the Impact of AI"
+          ]
+        }
+      ]
+    },
+    "quantitative": {
+      "title": "Quantitative Insight Covered",
+      "items": [
+        {
+          "text": "Detailed analysis of pay distribution for each job family / job level"
+        },
+        {
+          "text": "Breakdown of IT sector salary analysis :",
+          "list": [
+            "Category 1 - 150 or more staff",
+            "Category 2 - Less than 150 staff"
+          ]
+        },
+        {
+          "text": "Trend analysis for 4 selected roles :",
+          "list": [
+            "Software Engineer",
+            "Senior Software Engineer",
+            "Associate Tech Lead",
+            "Quality Assurance Engineer"
+          ]
+        },
+        {
+          "text": "YoY comparison of median salary levels for selected job families / job levels"
+        }
+      ]
+    }
+  },
+  "reports": {
+    "title": "Range of Reports Currently Available",
+    "items": [
+      {
+        "id": "standard",
+        "number": "Report 1",
+        "name": "Standard Report",
+        "intro": "This key industry-wide report will cover all IT and BPM participants in the study, presenting both qualitative and quantitative findings.",
+        "includes": [
+          "Basic Salary, Total Guaranteed cash, Total Cash and Total Compensation data for individual job roles in IT and BPM Industry",
+          "Salary percentiles and anchors for Minimum, Mean, 25th Percentile, Median (50th Percentile), 66th Percentile, 75th Percentile, 90th Percentile and Maximum.",
+          "Salary anchors segmented by size of workforce (150 or more employees and less than 150 employees) for the IT sector",
+          "Benefit analysis and key emerging trends"
+        ],
+        "footnote": "*All data will be presented in aggregate form to ensure company confidentiality.",
+        "images": [
+          {
+            "src": "compensation-benefits-report/report-cover.jpg",
+            "alt": "Report cover",
+            "width": 636,
+            "height": 900
+          },
+          {
+            "src": "compensation-benefits-report/standard-page-exec-summary.jpg",
+            "alt": "Sample page (blurred): Executive Summary",
+            "width": 495,
+            "height": 700
+          },
+          {
+            "src": "compensation-benefits-report/standard-page-wellbeing.jpg",
+            "alt": "Sample page (blurred): Multi-Generational well-being",
+            "width": 495,
+            "height": 700
+          }
+        ]
+      },
+      {
+        "id": "peer-cut",
+        "number": "Report 2",
+        "name": "Peer Cut Report",
+        "intro": "Available in Report format for participating companies to compare against peers.",
+        "includes": [
+          "Insights drawn from eight selected peer organisations of choice",
+          "Data for 3 additional job families of choice.",
+          "Salary percentiles and anchors for the Minimum, Mean, Median, 25th, 66th, 75th, 90th, and Maximum, benchmarked against your peer group",
+          "Benefits analysis, approaches to merit increment and workforce demographic trends observed within the peer set",
+          "Virtual Advisory Call (30 mins) with Deloitte Subject Matter Experts"
+        ],
+        "images": [
+          {
+            "src": "compensation-benefits-report/report-cover.jpg",
+            "alt": "Report cover",
+            "width": 636,
+            "height": 900
+          },
+          {
+            "src": "compensation-benefits-report/peer-cut-page-salary.jpg",
+            "alt": "Sample page (blurred): Detailed salary analysis",
+            "width": 484,
+            "height": 700
+          },
+          {
+            "src": "compensation-benefits-report/peer-cut-page-increments.jpg",
+            "alt": "Sample page (blurred): Approaches to merit-based salary increment trends",
+            "width": 484,
+            "height": 700
+          }
+        ]
+      },
+      {
+        "id": "peer-cut-datasheet",
+        "number": "Report 3",
+        "name": "Peer Cut Data Sheet",
+        "intro": "Available in Excel format for participating companies to compare against peers.",
+        "includes": [
+          "Salary percentiles and anchors for the Minimum, Mean, Median, 25th, 66th, 75th, 90th, and Maximum, benchmarked against eight selected peer organisations of choice"
+        ],
+        "images": [
+          {
+            "src": "compensation-benefits-report/report-cover.jpg",
+            "alt": "Report cover",
+            "width": 636,
+            "height": 900
+          },
+          {
+            "src": "compensation-benefits-report/peer-cut-datasheet.jpg",
+            "alt": "Sample Excel data sheet (blurred) with basic salary percentiles and market position",
+            "width": 1000,
+            "height": 317
+          }
+        ]
+      },
+      {
+        "id": "port-city",
+        "number": "Report 4",
+        "name": "Port City Report",
+        "intro": "This report will cover job roles in IT and BPM participants who are established in Port City",
+        "includes": [
+          "Basic Salary, Total Guaranteed cash, Total Cash and Total Compensation data for individual job roles in USD",
+          "Salary percentiles and anchors for Minimum, Mean, 25th Percentile, Median (50th Percentile), 66th Percentile, 75th Percentile, 90th Percentile and Maximum."
+        ],
+        "images": [
+          {
+            "src": "compensation-benefits-report/report-cover.jpg",
+            "alt": "Report cover",
+            "width": 636,
+            "height": 900
+          },
+          {
+            "src": "compensation-benefits-report/peer-cut-page-salary.jpg",
+            "alt": "Sample page (blurred): Detailed salary analysis",
+            "width": 484,
+            "height": 700
+          }
+        ]
+      }
+    ]
+  },
+  "availability": {
+    "title": "Availability of Reports for 2026",
+    "columns": [
+      "Report Type",
+      "Exclusive for Survey Participants",
+      "Available for non-participant",
+      "Availability"
+    ],
+    "rows": [
+      {
+        "report": "Survey Key Highlight Handout",
+        "participants": true,
+        "nonParticipants": false,
+        "availability": "FOC"
+      },
+      {
+        "report": "Standard Report",
+        "participants": true,
+        "nonParticipants": true,
+        "availability": "Purchase from SLASSCOM"
+      },
+      {
+        "report": "Peer Cut Report",
+        "participants": true,
+        "nonParticipants": false,
+        "availability": "Purchase from SLASSCOM"
+      },
+      {
+        "report": "Peer Cut Excel Data Sheet",
+        "participants": true,
+        "nonParticipants": false,
+        "availability": "Purchase from SLASSCOM"
+      },
+      {
+        "report": "Port City Report",
+        "participants": true,
+        "nonParticipants": true,
+        "availability": "Purchase from SLASSCOM"
+      }
+    ]
+  },
+  "contact": {
+    "cta": "Scan the QR code to register and secure your copy of the Sri Lanka IT & BPM Industry Compensation and Benefits Survey 2026!",
+    "registerUrl": "https://docs.google.com/forms/d/e/1FAIpQLScb1Ked836jgiv08DQky9kRRENouNZUU6UkJLk6-SE6Vxbc9Q/viewform",
+    "qr": {
+      "src": "compensation-benefits-report/register-qr.jpg",
+      "alt": "QR code to register for the Compensation and Benefits Survey 2026 report",
+      "width": 360,
+      "height": 360
+    },
+    "inquiriesLabel": "For inquiries contact",
+    "person": {
+      "name": "Rochelle Gomez",
+      "email": "rochelle@slasscom.lk",
+      "phone": "+94777330477"
+    },
+    "alternateEmail": "corpoffice@slasscom.lk"
+  },
+  "disclaimer": {
+    "slasscom": "This report was commissioned by SLASSCOM (Guarantee) Limited (“SLASSCOM”) and prepared by Deloitte Advisory Services (Pvt) Ltd (“Deloitte”), who conducted the Compensation & Benefits Survey and the analysis presented herein. It is intended solely for the recipient named in the introduction, is confidential to that recipient, and may not be copied, shared, published or redistributed, in whole or in part, without the prior written consent of SLASSCOM. The report is provided for informational purposes only, and its findings are based on data submitted by participating organisations, which has not been independently audited. While SLASSCOM has taken care in commissioning and publishing this report, SLASSCOM makes no representations or warranties, express or implied, regarding the accuracy, suitability or applicability of its content. Users are encouraged to independently verify the information and consult relevant experts or professionals before making any decisions based on its findings. SLASSCOM disclaims any liability for any direct, indirect, incidental, consequential or punitive damages arising out of the use of, or reliance upon, this report or any information contained herein. Deloitte's statement regarding its role and liability is set out below.",
+    "deloitte": [
+      "Deloitte refers to one or more of Deloitte Touche Tohmatsu Limited (“DTTL”), its global network of member firms, and their related entities (collectively, the “Deloitte organization”). DTTL (also referred to as “Deloitte Global”) and each of its member firms and related entities are legally separate and independent entities, which cannot obligate or bind each other in respect of third parties. DTTL and each DTTL member firm and related entity is liable only for its own acts and omissions, and not those of each other. DTTL does not provide services to clients. Please see www.deloitte.com/about to learn more.",
+      "Deloitte Asia Pacific Limited is a company limited by guarantee and a member firm of DTTL. Members of Deloitte Asia Pacific Limited and their related entities, each of which is a separate and independent legal entity, provide services from more than 100 cities across the region, including Auckland, Bangkok, Beijing, Bengaluru, Hanoi, Hong Kong, Jakarta, Kuala Lumpur, Manila, Melbourne, Mumbai, New Delhi, Osaka, Seoul, Shanghai, Singapore, Sydney, Taipei and Tokyo.",
+      "This communication contains general information only, and none of DTTL, its global network of member firms or their related entities is, by means of this communication, rendering professional advice or services. Before making any decision or taking any action that may affect your finances or your business, you should consult a qualified professional adviser.",
+      "No representations, warranties or undertakings (express or implied) are given as to the accuracy or completeness of the information in this communication, and none of DTTL, its member firms, related entities, employees or agents shall be liable or responsible for any loss or damage whatsoever arising directly or indirectly in connection with any person relying on this communication.",
+      "© 2026 Deloitte Advisory Services (Pvt) Ltd."
+    ]
+  }
+}

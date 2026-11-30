@@ -69,14 +69,18 @@
             "forumId": "membership",
             "isNew": false
         },
-        "comp_ben_survey": {
+        "compensation-benefits-report": {
             "title": "Compensation & Benefits Survey & Report",
             "description": "Comprehensive industry benchmark report on salaries, benefits, and workforce trends across Sri Lanka’s IT/BPM sector, incorporating AI job families, skill-based pay premiums, and talent competitiveness.",
             "forumId": "hr",
             "supportingForumIds": [
                 "capacity"
             ],
-            "isNew": false
+            "isNew": false,
+            "page": {
+                "route": "compensation-benefits-report",
+                "label": "View the 2026 Compensation & Benefits Report"
+            }
         },
         "nexttech_leadership": {
             "title": "NextTech Leadership Development Program",
@@ -394,7 +398,7 @@
                         "cxo_breakfasts",
                         "member_connects",
                         "tgit",
-                        "comp_ben_survey",
+                        "compensation-benefits-report",
                         "hr_summit",
                         "wtech_leadership",
                         "mental_health_wellness",

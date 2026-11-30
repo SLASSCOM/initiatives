@@ -1,5 +1,6 @@
 import { useRef, useEffect } from 'react'
 import { segmentIcons } from './SegmentRow'
+import { hrefFor, linkHandler } from '../router'
 
 function placementSummary(placements) {
   const groupCount = placements.reduce((n, p) => n + p.groups.length, 0)
@@ -119,6 +120,19 @@ export default function DetailModal({ initiative, onClose }) {
             <p className="text-text-secondary text-sm leading-relaxed">
               {initiative.description}
             </p>
+
+            {initiative.page?.route && (
+              <a
+                href={hrefFor(initiative.page.route)}
+                onClick={linkHandler(initiative.page.route, onClose)}
+                className="mt-5 group flex items-center justify-between gap-3 rounded-xl px-4 py-3 text-sm font-semibold text-white bg-brand-blue hover:bg-brand-blue-light transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-brand-blue"
+              >
+                <span>{initiative.page.label || 'Learn more'}</span>
+                <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4 shrink-0 transition-transform group-hover:translate-x-0.5" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5} aria-hidden="true">
+                  <path strokeLinecap="round" strokeLinejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                </svg>
+              </a>
+            )}
           </div>
 
           {initiative.placements?.length > 0 && (

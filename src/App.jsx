@@ -3,6 +3,13 @@ import Header from './components/Header'
 import Matrix from './components/Matrix'
 import DetailModal from './components/DetailModal'
 import Footer from './components/Footer'
+import CompensationBenefitsReportPage from './pages/CompensationBenefitsReportPage'
+import { useRoute } from './router'
+
+// Standalone pages, keyed by route (path relative to BASE_URL)
+const pages = {
+  'compensation-benefits-report': CompensationBenefitsReportPage,
+}
 
 function initiativeMatchesForum(initiative, forumId) {
   if (!initiative) return false
@@ -10,6 +17,13 @@ function initiativeMatchesForum(initiative, forumId) {
 }
 
 export default function App() {
+  const route = useRoute()
+  const Page = pages[route]
+  if (Page) return <Page />
+  return <MatrixApp />
+}
+
+function MatrixApp() {
   const [data, setData] = useState(null)
   const [error, setError] = useState(null)
   const [selectedInitiative, setSelectedInitiative] = useState(null)
