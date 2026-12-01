@@ -4,7 +4,6 @@ export default function Header({ forums, selectedForumId, onSelectForum, childre
   const chipBase =
     'inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full text-[11px] font-semibold border transition-colors cursor-pointer focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white'
 
-  const Title = forums ? 'h1' : 'span'
   const rowLayout = forums
     ? 'flex flex-col gap-3 py-3 sm:flex-row sm:items-center sm:justify-between sm:min-h-16 sm:py-2.5'
     : 'flex items-center justify-between gap-3 min-h-14 py-2.5 sm:min-h-16'
@@ -17,6 +16,7 @@ export default function Header({ forums, selectedForumId, onSelectForum, childre
           <a
             href={hrefFor()}
             onClick={linkHandler('')}
+            aria-label={forums ? undefined : 'SLASSCOM Initiatives'}
             className="flex items-center gap-3 min-w-0 rounded focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white"
           >
             <img
@@ -24,9 +24,11 @@ export default function Header({ forums, selectedForumId, onSelectForum, childre
               alt="SLASSCOM"
               className="h-7 sm:h-8 w-auto flex-shrink-0"
             />
-            <Title className="font-heading text-white font-bold text-base sm:text-lg leading-tight truncate border-l border-white/20 pl-3">
-              SLASSCOM Initiatives
-            </Title>
+            {forums && (
+              <h1 className="font-heading text-white font-bold text-base sm:text-lg leading-tight truncate border-l border-white/20 pl-3">
+                SLASSCOM Initiatives
+              </h1>
+            )}
           </a>
 
           {/* Page-specific actions (e.g. back link on standalone pages) */}

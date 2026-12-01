@@ -84,71 +84,58 @@ function NumberBadge({ n, className = '' }) {
 
 /* ─── Sections ─── */
 function Hero() {
-  const { hero } = content
+  const { hero, meta } = content
   return (
     <section className="report-hero relative overflow-hidden text-white">
-      <div className="relative max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 pt-6 pb-12 sm:pt-8 sm:pb-16 lg:pb-20">
+      <div className="relative max-w-[1200px] mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-8 sm:pt-6 sm:pb-12">
+        <h1 className="sr-only">{meta.fullTitle}</h1>
+
         {/* Breadcrumb */}
-        <nav aria-label="Breadcrumb" className="mb-8 sm:mb-12">
-          <ol className="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm text-white/60">
+        <nav aria-label="Breadcrumb" className="mb-4 sm:mb-5">
+          <ol className="flex flex-wrap items-center gap-1.5 text-xs sm:text-sm text-white/65">
             <li>
               <a href={hrefFor()} onClick={linkHandler('')} className="hover:text-white hover:underline transition-colors">
                 Initiatives
               </a>
             </li>
             <li aria-hidden="true">/</li>
-            <li aria-current="page" className="text-white/90 font-medium">
+            <li aria-current="page" className="text-white/95 font-medium">
               Compensation &amp; Benefits Survey &amp; Report
             </li>
           </ol>
         </nav>
 
-        <div className="grid items-center gap-10 lg:gap-16 lg:grid-cols-[minmax(0,7fr)_minmax(0,5fr)]">
-          <div>
-            <p className="text-xs sm:text-sm font-bold uppercase tracking-[0.18em] text-white/70 mb-4">{hero.eyebrow}</p>
-            <h1 className="font-heading font-extrabold leading-[1.05] text-4xl sm:text-5xl lg:text-6xl">
-              {hero.titleLines.map((line) => (
-                <span key={line} className="block">{line}</span>
-              ))}
-              <span className="block text-report-accent mt-1">{hero.year}</span>
-            </h1>
-            <p className="mt-5 inline-flex items-center rounded-full border border-white/20 bg-white/10 px-3.5 py-1.5 text-sm font-semibold">
-              {hero.edition}
-            </p>
+        {/* Cover graphic with CTA buttons overlaid towards bottom on desktop, stacked below on mobile */}
+        <div className="relative">
+          <img
+            src={asset(hero.banner.src)}
+            alt={hero.banner.alt}
+            width={hero.banner.width}
+            height={hero.banner.height}
+            fetchPriority="high"
+            className="w-full h-auto border border-white/10 shadow-2xl"
+          />
 
-            <div className="mt-8">
-              <p className="text-[11px] font-bold uppercase tracking-wider text-white/50 mb-2">{hero.partnerLabel}</p>
-              <img src={asset('compensation-benefits-report/deloitte-logo-white.png')} alt="Deloitte" width="400" height="95" className="h-7 sm:h-8 w-auto" />
-            </div>
-
-            <div className="mt-9 flex flex-wrap gap-3">
-              <a
-                href="#register"
-                className="inline-flex items-center gap-2 rounded-full bg-white px-5 py-2.5 text-sm font-bold text-brand-blue shadow-sm hover:bg-white/90 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-              >
-                Secure your copy
-                <Icon name="arrowRight" className="w-4 h-4" strokeWidth={2.25} />
-              </a>
-              <a
-                href="#reports"
-                className="inline-flex items-center gap-2 rounded-full border border-white/30 px-5 py-2.5 text-sm font-semibold text-white hover:bg-white/10 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
-              >
-                Explore the reports
-              </a>
-            </div>
-          </div>
-
-          <div className="flex justify-center lg:justify-end">
-            <img
-              src={asset(hero.cover.src)}
-              alt={hero.cover.alt}
-              width={hero.cover.width}
-              height={hero.cover.height}
-              fetchPriority="high"
-              className="report-cover w-full max-w-[260px] sm:max-w-[320px] lg:max-w-[380px] h-auto rounded-md"
-            />
+          <div className="mt-5 flex flex-wrap items-center justify-center sm:justify-start gap-3 lg:mt-0 lg:absolute lg:bottom-5 lg:left-7 xl:bottom-7 xl:left-10">
+            <a
+              href="#register"
+              className="inline-flex items-center gap-2 rounded-full bg-[#FFB800] px-5 py-2.5 text-sm font-bold text-[#04244d] shadow-md hover:bg-[#ffc633] transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              Secure your copy
+              <Icon name="arrowRight" className="w-4 h-4" strokeWidth={2.25} />
+            </a>
+            <a
+              href="#reports"
+              className="inline-flex items-center gap-2 rounded-full border border-white/35 bg-[#04244d]/75 backdrop-blur-xs px-5 py-2.5 text-sm font-semibold text-white hover:bg-[#04244d]/95 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
+            >
+              Explore the reports
+            </a>
           </div>
         </div>
+
+        <p className="mt-4 text-center sm:text-left lg:text-right text-xs font-medium text-white/60">
+          {hero.edition}
+        </p>
       </div>
     </section>
   )
@@ -459,7 +446,7 @@ function Availability() {
                 <td><Mark yes={row.nonParticipants} label={colNon} /></td>
                 <td>
                   <span className={`inline-flex rounded-full px-2.5 py-1 text-xs font-semibold ${
-                    row.availability === 'FOC' ? 'bg-emerald-50 text-emerald-700' : 'bg-brand-blue/[0.07] text-brand-blue'
+                    row.availability === 'Request from SLASSCOM' ? 'bg-emerald-50 text-emerald-700' : 'bg-brand-blue/[0.07] text-brand-blue'
                   }`}>
                     {row.availability}
                   </span>
@@ -502,26 +489,26 @@ function Register() {
             </div>
             <div className="rounded-2xl border border-white/12 bg-white/[0.06] p-5 sm:p-6">
               <p className="text-[11px] font-bold uppercase tracking-wider text-white/60">{c.inquiriesLabel}</p>
-              <p className="mt-2 font-heading font-bold text-lg">{c.person.name}</p>
-              <ul className="mt-3 space-y-2 text-sm">
-                <li>
-                  <a href={`mailto:${c.person.email}`} className="inline-flex items-center gap-2 text-white/85 hover:text-white hover:underline">
-                    <Icon name="mail" className="w-4 h-4 shrink-0" />
-                    {c.person.email}
-                  </a>
-                </li>
-                <li>
-                  <a href={`tel:${c.person.phone}`} className="inline-flex items-center gap-2 text-white/85 hover:text-white hover:underline">
-                    <Icon name="phone" className="w-4 h-4 shrink-0" />
-                    {c.person.phone}
-                  </a>
-                </li>
+              <ul className="mt-3 space-y-3">
+                {c.people.map((person) => (
+                  <li key={person.name}>
+                    <p className="font-heading font-bold text-base leading-snug">{person.name}</p>
+                    <a
+                      href={`tel:${person.phone.replace(/\s+/g, '')}`}
+                      className="mt-0.5 inline-flex items-center gap-2 text-sm text-white/85 hover:text-white hover:underline"
+                    >
+                      <Icon name="phone" className="w-4 h-4 shrink-0" />
+                      {person.phone}
+                    </a>
+                  </li>
+                ))}
               </ul>
-              <p className="mt-3 text-xs text-white/50">Or</p>
-              <a href={`mailto:${c.alternateEmail}`} className="mt-1 inline-flex items-center gap-2 text-sm text-white/85 hover:text-white hover:underline">
-                <Icon name="mail" className="w-4 h-4 shrink-0" />
-                {c.alternateEmail}
-              </a>
+              <div className="mt-4 border-t border-white/15 pt-3.5">
+                <a href={`mailto:${c.email}`} className="inline-flex items-center gap-2 text-sm text-white/85 hover:text-white hover:underline">
+                  <Icon name="mail" className="w-4 h-4 shrink-0" />
+                  {c.email}
+                </a>
+              </div>
             </div>
           </div>
         </div>
@@ -572,8 +559,7 @@ export default function CompensationBenefitsReportPage() {
           className="inline-flex shrink-0 items-center gap-1.5 rounded-full border border-white/15 bg-white/10 px-3 py-1.5 text-xs font-semibold text-white/90 hover:bg-white/20 transition-colors focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-white"
         >
           <Icon name="arrowLeft" className="w-3.5 h-3.5" strokeWidth={2.5} />
-          <span className="hidden sm:inline">All initiatives</span>
-          <span className="sm:hidden">Back</span>
+          <span>All initiatives</span>
         </a>
       </Header>
 

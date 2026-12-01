@@ -7,19 +7,12 @@
     "initiativeId": "compensation-benefits-report"
   },
   "hero": {
-    "eyebrow": "Sri Lanka IT & BPM Industry",
-    "titleLines": [
-      "Compensation and",
-      "Benefits Report"
-    ],
-    "year": "2026",
     "edition": "Released November 2026",
-    "partnerLabel": "Technical Partner",
-    "cover": {
-      "src": "compensation-benefits-report/report-cover.jpg",
-      "alt": "Cover of the SLASSCOM Sri Lanka IT & BPM Industry Compensation and Benefits Report 2026, November 2026, by SLASSCOM and Deloitte",
-      "width": 636,
-      "height": 900
+    "banner": {
+      "src": "compensation-benefits-report/hero-banner.jpg",
+      "alt": "SLASSCOM Compensation and Benefits Report 2026 — Discover the latest industry insights and what it means for your organisation. In partnership with Deloitte as Technical Partner and Survey Facilitator.",
+      "width": 1600,
+      "height": 902
     }
   },
   "understanding": {
@@ -347,8 +340,8 @@
       {
         "report": "Survey Key Highlight Handout",
         "participants": true,
-        "nonParticipants": false,
-        "availability": "FOC"
+        "nonParticipants": true,
+        "availability": "Request from SLASSCOM"
       },
       {
         "report": "Standard Report",
@@ -386,12 +379,17 @@
       "height": 360
     },
     "inquiriesLabel": "For inquiries contact",
-    "person": {
-      "name": "Rochelle Gomez",
-      "email": "rochelle@slasscom.lk",
-      "phone": "+94777330477"
-    },
-    "alternateEmail": "corpoffice@slasscom.lk"
+    "people": [
+      {
+        "name": "Rochelle Gomez",
+        "phone": "+94 77 733 0477"
+      },
+      {
+        "name": "Firza Shara",
+        "phone": "+94 78 480 8384"
+      }
+    ],
+    "email": "corpoffice@slasscom.lk"
   },
   "disclaimer": {
     "slasscom": "This report was commissioned by SLASSCOM (Guarantee) Limited (“SLASSCOM”) and prepared by Deloitte Advisory Services (Pvt) Ltd (“Deloitte”), who conducted the Compensation & Benefits Survey and the analysis presented herein. It is intended solely for the recipient named in the introduction, is confidential to that recipient, and may not be copied, shared, published or redistributed, in whole or in part, without the prior written consent of SLASSCOM. The report is provided for informational purposes only, and its findings are based on data submitted by participating organisations, which has not been independently audited. While SLASSCOM has taken care in commissioning and publishing this report, SLASSCOM makes no representations or warranties, express or implied, regarding the accuracy, suitability or applicability of its content. Users are encouraged to independently verify the information and consult relevant experts or professionals before making any decisions based on its findings. SLASSCOM disclaims any liability for any direct, indirect, incidental, consequential or punitive damages arising out of the use of, or reliance upon, this report or any information contained herein. Deloitte's statement regarding its role and liability is set out below.",

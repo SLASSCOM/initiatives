@@ -97,18 +97,6 @@ dialog.detail-modal::backdrop {
   box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
 }
 
-.report-cover {
-  box-shadow:
-    0 30px 60px -20px rgba(0, 0, 0, 0.6),
-    0 0 0 1px rgba(255, 255, 255, 0.08);
-  transform: perspective(1200px) rotateY(-8deg) rotateX(2deg);
-  transition: transform 0.4s ease;
-}
-
-.report-cover:hover {
-  transform: perspective(1200px) rotateY(0deg) rotateX(0deg);
-}
-
 /* Methodology timeline: vertical line on mobile, horizontal on desktop */
 .report-timeline-step::before {
   content: "";
@@ -267,7 +255,6 @@ dialog.detail-modal::backdrop {
     animation: none;
   }
 
-  .report-cover,
   .report-page {
     transition: none;
   }
